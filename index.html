@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 
 </head>
-<body>
+<body id="top">
     <!-- Page Loader -->
     <div class="page-loader" id="pageLoader">
         <div class="loader-content">
@@ -28,7 +28,7 @@
 
     <!-- Header -->
     <header class="header">
-        <a href="#" class="header-logo">
+        <a href="#top" class="header-logo">
             <span>🏠</span>
             Lunifer
         </a>
@@ -48,13 +48,13 @@
             <h6 class="hero-title-slogan">Lorem ipsum</h1>
             <h1 class="hero-title">Lorem ipsum dolor sit amet consectetur. Egestas volutpat tellus.</h1>
             <div class="hero-buttons">
-                <a href="" class="hero-btn primary">Консультація</a>
-                <a href="" class="hero-btn secondary">Прорахувати ціну</a>
+                <a href="#contact" class="hero-btn primary order-trigger">Консультація</a>
+                <a href="#properties" class="hero-btn secondary">Прорахувати ціну</a>
             </div>
         </div>
     </section>
 
-    <div class="wrapper">
+    <div class="wrapper" id="portfolio">
         <div class="portfolio-container">
             <nav class="category-menu" id="categoryMenu"></nav>
             <div class="projects-container" id="projectsContainer"></div>
@@ -91,11 +91,12 @@
                 <div class="promo-content">
                     <h2>Шинопровод в подарок при заказе потолка</h2>
                     <p>Специальное предложение: при заказе установки натяжного потолка получите систему трекового освещения в подарок. Качественное освещение с современным дизайном для вашего интерьера.</p>
-                    <form class="promo-form" onsubmit="event.preventDefault(); alert('Спасибо за вашу заявку!');">
-                        <input type="text" class="promo-input" placeholder="Ваше имя" required>
-                        <input type="tel" class="promo-input" placeholder="Телефон" required>
+                    <form class="promo-form" id="promoForm">
+                        <input type="text" class="promo-input" id="promoName" placeholder="Ваше имя" required>
+                        <input type="tel" class="promo-input" id="promoPhone" placeholder="Телефон" required>
                         <button type="submit" class="promo-submit-btn">Получить предложение</button>
                     </form>
+                    <p class="form-feedback" id="promoFormMessage" hidden></p>
                 </div>
                 <div class="promo-image">
                     <div class="promo-image-icon">💡</div>
@@ -104,7 +105,7 @@
             </div>
         </section>
 
-        <section class="housing-section">
+        <section class="housing-section" id="properties">
             <div class="housing-header">
                 <h2 class="housing-title">Сравнение жилых вариантов</h2>
                 <p class="housing-subtitle">Выберите оптимальный вариант для вашей семьи</p>
@@ -295,6 +296,7 @@
 
                 <button type="submit" class="form-submit">Відправити заявку</button>
             </form>
+            <p class="form-feedback" id="orderFormMessage" hidden></p>
         </div>
     </div>
 
@@ -691,6 +693,9 @@
         const modal = document.getElementById('orderModal');
         const closeBtn = document.getElementById('closeModal');
         const orderForm = document.getElementById('orderForm');
+        const promoForm = document.getElementById('promoForm');
+        const promoFormMessage = document.getElementById('promoFormMessage');
+        const orderFormMessage = document.getElementById('orderFormMessage');
 
         function openModal() {
             modal.classList.add('active');
@@ -700,6 +705,25 @@
         function closeModal() {
             modal.classList.remove('active');
             document.body.style.overflow = '';
+        }
+
+        function showFormMessage(element, text) {
+            if (!element) return;
+            element.textContent = text;
+            element.hidden = false;
+        }
+
+        function hideFormMessage(element) {
+            if (!element) return;
+            element.hidden = true;
+            element.textContent = '';
+        }
+
+        function scrollToSection(selector) {
+            const section = document.querySelector(selector);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
         }
 
         closeBtn.addEventListener('click', closeModal);
@@ -712,6 +736,7 @@
 
         orderForm.addEventListener('submit', (e) => {
             e.preventDefault();
+            hideFormMessage(orderFormMessage);
             
             const formData = {
                 name: document.getElementById('name').value,
@@ -722,11 +747,46 @@
             };
 
             console.log('Form submitted:', formData);
-            
-            alert('Дякуємо! Ваша заявка прийнята. Ми зв\'яжемося з вами найближчим часом.');
+            showFormMessage(orderFormMessage, 'Дякуємо! Заявку отримано. Ми звʼяжемося з вами найближчим часом.');
             
             orderForm.reset();
-            closeModal();
+            setTimeout(() => {
+                closeModal();
+                hideFormMessage(orderFormMessage);
+            }, 1800);
+        });
+
+        promoForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            hideFormMessage(promoFormMessage);
+
+            const promoName = document.getElementById('promoName').value.trim();
+            const promoPhone = document.getElementById('promoPhone').value.trim();
+
+            document.getElementById('name').value = promoName;
+            document.getElementById('phone').value = promoPhone;
+            document.getElementById('message').value = 'Хочу отримати акційну пропозицію на натяжну стелю з шинопроводом у подарунок.';
+
+            showFormMessage(promoFormMessage, 'Дані підставлено у форму. Завершіть заявку у вікні, що відкрилось.');
+            openModal();
+        });
+
+        document.querySelectorAll('.order-trigger').forEach((trigger) => {
+            trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                openModal();
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', (e) => {
+                const target = anchor.getAttribute('href');
+                if (!target || target === '#') return;
+                const destination = document.querySelector(target);
+                if (!destination) return;
+                e.preventDefault();
+                destination.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
         });
 
         // Catalog data
@@ -851,10 +911,15 @@
         let currentSlide = 0;
         const slides = document.querySelectorAll('.carousel-slide');
         const totalSlides = slides.length;
+        const nextSlideBtn = document.getElementById('nextBtn');
+        const prevSlideBtn = document.getElementById('prevBtn');
+        const carouselDots = document.getElementById('carouselDots');
+        const videoCarousel = document.querySelector('.video-carousel');
+        const videoCarouselContainer = document.querySelector('.video-carousel-container');
 
         function renderCarouselDots() {
-            const dotsContainer = document.getElementById('carouselDots');
-            dotsContainer.innerHTML = Array.from({ length: totalSlides }, (_, i) => `
+            if (!carouselDots || !totalSlides) return;
+            carouselDots.innerHTML = Array.from({ length: totalSlides }, (_, i) => `
                 <div class="carousel-dot ${i === currentSlide ? 'active' : ''}" data-index="${i}"></div>
             `).join('');
 
@@ -866,6 +931,7 @@
         }
 
         function goToSlide(index) {
+            if (!totalSlides) return;
             slides.forEach((slide, i) => {
                 slide.classList.toggle('active', i === index);
             });
@@ -878,22 +944,24 @@
         }
 
         function nextSlide() {
+            if (!totalSlides) return;
             goToSlide((currentSlide + 1) % totalSlides);
         }
 
         function prevSlide() {
+            if (!totalSlides) return;
             goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
         }
 
-        document.getElementById('nextBtn').addEventListener('click', nextSlide);
-        document.getElementById('prevBtn').addEventListener('click', prevSlide);
+        if (nextSlideBtn) nextSlideBtn.addEventListener('click', nextSlide);
+        if (prevSlideBtn) prevSlideBtn.addEventListener('click', prevSlide);
 
         renderCarouselDots();
 
         // Keyboard navigation
         document.addEventListener('keydown', (e) => {
             const activeElement = document.activeElement;
-            const isCarouselFocused = document.querySelector('.video-carousel').contains(activeElement);
+            const isCarouselFocused = videoCarousel ? videoCarousel.contains(activeElement) : false;
             
             if (isCarouselFocused) {
                 if (e.key === 'ArrowRight') nextSlide();
@@ -905,14 +973,16 @@
         let touchStartX = 0;
         let touchEndX = 0;
 
-        document.querySelector('.video-carousel-container').addEventListener('touchstart', (e) => {
-            touchStartX = e.changedTouches[0].screenX;
-        });
+        if (videoCarouselContainer) {
+            videoCarouselContainer.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+            });
 
-        document.querySelector('.video-carousel-container').addEventListener('touchend', (e) => {
-            touchEndX = e.changedTouches[0].screenX;
-            handleSwipe();
-        });
+            videoCarouselContainer.addEventListener('touchend', (e) => {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            });
+        }
 
         function handleSwipe() {
             if (touchEndX < touchStartX - 50) nextSlide();
@@ -983,15 +1053,15 @@
                     <div class="housing-card-content">
                         <h3 class="housing-card-title">${property.title}</h3>
                         <div class="housing-card-actions">
-                            <button class="housing-action-btn" title="Call">
+                            <button class="housing-action-btn" title="Call" data-action="call" data-phone="+380966773030">
                                 <span class="housing-action-icon">☎️</span>
                                 <span>Call</span>
                             </button>
-                            <button class="housing-action-btn" title="Chat">
+                            <button class="housing-action-btn" title="Chat" data-action="chat">
                                 <span class="housing-action-icon">💬</span>
                                 <span>Chat</span>
                             </button>
-                            <button class="housing-action-btn primary" title="Add to Favorites">
+                            <button class="housing-action-btn primary" title="Add to Favorites" data-action="order">
                                 <span class="housing-action-icon">♥</span>
                                 <span>Add</span>
                             </button>
@@ -1003,6 +1073,27 @@
 
         // Initialize housing cards
         renderHousingCards();
+
+        document.getElementById('housingGrid').addEventListener('click', (e) => {
+            const actionButton = e.target.closest('[data-action]');
+            if (!actionButton) return;
+
+            const action = actionButton.dataset.action;
+
+            if (action === 'call') {
+                window.location.href = `tel:${actionButton.dataset.phone}`;
+                return;
+            }
+
+            if (action === 'chat') {
+                scrollToSection('#contact');
+                return;
+            }
+
+            if (action === 'order') {
+                openModal();
+            }
+        });
         </script>
         
         <script src="./js/loader.js"></script>
@@ -1328,7 +1419,7 @@
     </section>
 
     <!-- Contact and Footer Section -->
-    <section class="contact-footer-section">
+    <section class="contact-footer-section" id="contact">
         <div class="footer-section-new">
             <div class="footer-wrapper-new">
                 <!-- Left Column: Address, Contact, Hours -->
@@ -1354,13 +1445,13 @@
                 </div>
 
                 <!-- Middle Column: Social Media -->
-                <div class="footer-column-middle">
+                    <div class="footer-column-middle">
                     <div class="footer-column-title">Следите за нами</div>
                     <div class="social-links">
-                        <a href="#" class="social-link" title="Facebook">f</a>
-                        <a href="#" class="social-link" title="Instagram">📷</a>
-                        <a href="#" class="social-link" title="Twitter">𝕏</a>
-                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="tel:+380966773030" class="social-link" title="Call us">📞</a>
+                        <a href="#contact" class="social-link" title="Contact section">📷</a>
+                        <a href="#portfolio" class="social-link" title="Portfolio">𝕏</a>
+                        <a href="#properties" class="social-link" title="Properties">in</a>
                     </div>
                 </div>
 
@@ -1368,18 +1459,18 @@
                 <div class="footer-column-right">
                     <div class="footer-column-title">Ссылки сайта</div>
                     <div class="footer-links-column">
-                        <a href="#" class="footer-link-item">Style Guide</a>
-                        <a href="#" class="footer-link-item">Privacy Policy</a>
-                        <a href="#" class="footer-link-item">Terms of Service</a>
-                        <a href="#" class="footer-link-item">Licenses</a>
-                        <a href="#" class="footer-link-item">Cookies Settings</a>
+                        <a href="#top" class="footer-link-item">На початок</a>
+                        <a href="#portfolio" class="footer-link-item">Портфоліо</a>
+                        <a href="#properties" class="footer-link-item">Порівняння</a>
+                        <a href="#contact" class="footer-link-item">Контакти</a>
+                        <a href="tel:+380966773030" class="footer-link-item">Подзвонити</a>
                     </div>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <div class="footer-copyright-text">
-                    © 2023 Ваша компанія | Designed by <a href="#">Vlad Ihnatov</a> - Powered by <a href="#">Code</a>
+                    © 2023 Ваша компанія | Designed by <a href="https://github.com/vladihnatovvv" target="_blank" rel="noreferrer">Vlad Ihnatov</a> - Powered by <a href="#top">Code</a>
                 </div>
             </div>
         </div>

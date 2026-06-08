@@ -4,6 +4,9 @@
     --main-white: #fff;
 
   }
+html {
+    scroll-behavior: smooth;
+}
 * {
     margin: 0;
     padding: 0;
@@ -16,6 +19,13 @@ body {
     color: var(--main-black);
     line-height: 1.6;
     overflow-x: hidden;
+}
+
+.form-feedback {
+    margin-top: 14px;
+    color: #166534;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 /* Page Loader */
