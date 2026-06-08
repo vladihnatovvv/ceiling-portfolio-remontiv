@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо Ремонтів</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span>🏠</span>
+                <span>Lunifer</span>
+            </div>
+            <div class="loader-progress">
+                <div class="progress-bar"></div>
+            </div>
+            <div class="loader-counter">
+                <span class="counter-number" id="loaderNumber">0</span>
+                <span class="counter-percent">%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="header-logo">
+            <span>🏠</span>
+            Lunifer
+        </a>
+        <nav class="header-nav">
+            <a href="#portfolio" class="header-nav-link">Portfolio</a>
+            <a href="#properties" class="header-nav-link">Properties</a>
+            <a href="#contact" class="header-nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-background">
+            <img src="./img/background.png" alt="Modern Cozy Bedroom">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h6 class="hero-title-slogan">Lorem ipsum</h1>
+            <h1 class="hero-title">Lorem ipsum dolor sit amet consectetur. Egestas volutpat tellus.</h1>
+            <div class="hero-buttons">
+                <a href="" class="hero-btn primary">Консультація</a>
+                <a href="" class="hero-btn secondary">Прорахувати ціну</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrapper">
+        <div class="portfolio-container">
+            <nav class="category-menu" id="categoryMenu"></nav>
+            <div class="projects-container" id="projectsContainer"></div>
+        </div>
+
+        <section class="catalog-section">
+            <div class="catalog-header">
+                <h2 class="catalog-title">Каталог об'єктів нерухомості</h2>
+                <div class="catalog-tabs">
+                    <button class="catalog-tab active" data-tab="todos">Todos</button>
+                    <button class="catalog-tab" data-tab="apartamentos">Apartamentos</button>
+                    <button class="catalog-tab" data-tab="casas">Casas</button>
+                    <button class="catalog-tab" data-tab="comercios">Comercios</button>
+                    <button class="catalog-tab" data-tab="terrenos">Terrenos</button>
+                    <button class="catalog-tab" data-tab="oficinas">Oficinas</button>
+                    <button class="catalog-tab" data-tab="garagens">Garagens</button>
+                    <button class="catalog-tab" data-tab="penthouses">Penthouses</button>
+                </div>
+            </div>
+
+            <div class="catalog-grid" id="catalogGrid"></div>
+
+            <div class="catalog-contact-section">
+                <button class="catalog-contact-btn" id="catalogContactBtn">
+                    <span>📞</span>
+                    <span>Зв'яжіться з нами</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Promotional Block -->
+        <section class="promo-section">
+            <div class="promo-block">
+                <div class="promo-content">
+                    <h2>Шинопровод в подарок при заказе потолка</h2>
+                    <p>Специальное предложение: при заказе установки натяжного потолка получите систему трекового освещения в подарок. Качественное освещение с современным дизайном для вашего интерьера.</p>
+                    <form class="promo-form" onsubmit="event.preventDefault(); alert('Спасибо за вашу заявку!');">
+                        <input type="text" class="promo-input" placeholder="Ваше имя" required>
+                        <input type="tel" class="promo-input" placeholder="Телефон" required>
+                        <button type="submit" class="promo-submit-btn">Получить предложение</button>
+                    </form>
+                </div>
+                <div class="promo-image">
+                    <div class="promo-image-icon">💡</div>
+                    <p>Современная система трекового освещения для любого помещения</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="housing-section">
+            <div class="housing-header">
+                <h2 class="housing-title">Сравнение жилых вариантов</h2>
+                <p class="housing-subtitle">Выберите оптимальный вариант для вашей семьи</p>
+            </div>
+<div class="housing-table-wrapper">
+    <div class="housing-table">
+        <div class="housing-header-row">
+            <div class="housing-header-cell">LumFer <span style="font-size: 12px;background-color: #E80403;border-radius: 6px;padding: 4px 11px;">Premium</span></div>
+            <div class="housing-header-cell">Teqtum Euro</div>
+            <div class="housing-header-cell">Bauf <span style="font-size: 12px;background-color: #E80403;border-radius: 6px;padding: 4px 11px;">Premium</span></div>
+            <div class="housing-header-cell">MSD Premium <span style="font-size: 12px;background-color: #1a1a1a;border-radius: 6px;padding: 4px 11px;">Premium</span></div>
+        </div>
+
+        <div class="housing-row">
+            <div class="housing-cell value">Германия</div>
+            <div class="housing-cell value">Германия</div>
+            <div class="housing-cell value">Германия</div>
+            <div class="housing-cell value">Китай</div>
+        </div>
+
+        <div class="housing-row">
+            <div class="housing-cell value">Мат, Сатин, Глянец</div>
+            <div class="housing-cell value">Мат, Сатин, Глянец</div>
+            <div class="housing-cell value">Мат</div>
+            <div class="housing-cell value">Мат, Сатин, Глянец</div>
+        </div>
+        <div class="housing-row">
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span> 3,05/4,5 м</div>
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>4,5 м</div>
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>3,2/4,5 м</div>
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>3,2 м/5 м</div>
+        </div>
+
+        <div class="housing-row">
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,33 мм</div>
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,22 мм</div>
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,23/0,27 мм</div>
+            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,18 мм</div>
+        </div>
+
+        <div class="housing-row">
+            <div class="housing-cell value">Премиум</div>
+            <div class="housing-cell value">Премиум</div>
+            <div class="housing-cell value">Стандарт</div>
+            <div class="housing-cell value">Стандарт</div>
+        </div>
+        <div class="housing-row">
+            <div class="housing-cell description">Преимущества: двухкомпонентное
+                полотно, повышенная эластичность и
+                прочность, не воспламеняется при
+                контакте с огнем</div>
+            <div class="housing-cell description">Преимущества: повышенная эластичность
+                и прочность, негорючий материал,
+                антиплесень</div>
+            <div class="housing-cell description">Преимущества: Антиплесень, 
+                защита от подделок</div>
+            <div class="housing-cell description">Преимущества: проверка
+                на подлинность</div>
+        </div>
+        <div class="housing-row">
+            <div class="housing-cell description">Экологичность: Идеально подходит для
+                детских и спальных помещений,
+                европейский сертификат качества,
+                проверка на подлинность</div>
+            <div class="housing-cell description">Экологичность: Идеально подходит для
+                детских и спальных помещений,
+                европейский сертификат качества,
+                проверка на подлинность</div>
+            <div class="housing-cell description">Экологичность: Безопасно для детских и спальных помещений, европейские
+                сертификаты качества</div>
+            <div class="housing-cell description">Экологичность: европейские сертификаты качества</div>
+        </div>
+    </div>
+</div>
+            <!-- <div class="housing-table">
+                <div class="housing-header-row">
+                    <div class="housing-header-cell">LumFer <span style="font-size: 12px;background-color: #E80403;border-radius: 6px;padding: 4px 11px;">Premium</span></div>
+                    <div class="housing-header-cell">Teqtum Euro </div>
+                    <div class="housing-header-cell">Bauf <span style="font-size: 12px;background-color: #E80403;border-radius: 6px;padding: 4px 11px;">Premium</span></div>
+                    <div class="housing-header-cell">MSD Premium <span style="font-size: 12px;background-color: #1a1a1a;border-radius: 6px;padding: 4px 11px;">Premium</span></div>
+                </div>
+
+                <div class="housing-row">
+                   <div class="housing-cell value">Германия</div>
+                    <div class="housing-cell value">Германия</div>
+                    <div class="housing-cell value">Германия</div>
+                    <div class="housing-cell value">Китай</div>
+                </div>
+
+                <div class="housing-row">
+                    <div class="housing-cell value">Мат, Сатин, Глянец</div>
+                    <div class="housing-cell value">Мат, Сатин, Глянец</div>
+                    <div class="housing-cell value">Мат</div>
+                    <div class="housing-cell value">Мат, Сатин, Глянец</div>
+                </div>
+                <div class="housing-row">
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span> 3,05/4,5 м</div>
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>4,5 м</div>
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>3,2/4,5 м</div>
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>3,2 м/5 м</div>
+                </div>
+
+                <div class="housing-row">
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,33 мм</div>
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,22 мм</div>
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,23/0,27 мм</div>
+                    <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,18 мм</div>
+                </div>
+
+                <div class="housing-row">
+                    <div class="housing-cell value">Премиум</div>
+                    <div class="housing-cell value">Премиум</div>
+                    <div class="housing-cell value">Стандарт</div>
+                    <div class="housing-cell value">Стандарт</div>
+                </div>
+                <div class="housing-row">
+                    <div class="housing-cell description">Преимущества: двухкомпонентное
+                        полотно, повышенная эластичность и
+                        прочность, не воспламеняется при
+                        контакте с огнем</div>
+                    <div class="housing-cell description">Преимущества: повышенная эластичность
+                        и прочность, негорючий материал,
+                        антиплесень</div>
+                    <div class="housing-cell description">Преимущества: Антиплесень, 
+                        защита от подделок</div>
+                    <div class="housing-cell description">Преимущества: проверка
+                        на подлинность</div>
+                </div>
+                <div class="housing-row">
+                    <div class="housing-cell description">Экологичность: Идеально подходит для
+                        детских и спальных помещений,
+                        европейский сертификат качества,
+                        проверка на подлинность</div>
+                    <div class="housing-cell description">Экологичность: Идеально подходит для
+                        детских и спальных помещений,
+                        европейский сертификат качества,
+                        проверка на подлинность</div>
+                    <div class="housing-cell description">Экологичность: Безопасно для детских и спальных помещений, европейские
+                        сертификаты качества</div>
+                    <div class="housing-cell description">Экологичность: европейские сертификаты качества</div>
+                </div>
+            </div> -->
+        </section>
+    </div>
+
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">×</button>
+            <h2 class="modal-title">Замовити консультацію</h2>
+            <p class="modal-subtitle">Заповніть форму і наш фахівець зв'яжеться з вами протягом 15 хвилин</p>
+            
+            <form id="orderForm">
+                <div class="form-group">
+                    <label class="form-label" for="name">Ваше ім'я *</label>
+                    <input type="text" id="name" class="form-input" required placeholder="Іван Петренко">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="phone">Телефон *</label>
+                    <input type="tel" id="phone" class="form-input" required placeholder="+380 (XX) XXX-XX-XX">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" id="email" class="form-input" placeholder="example@mail.com">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="roomType">Тип приміщення *</label>
+                    <select id="roomType" class="form-select" required>
+                        <option value="">Оберіть тип приміщення</option>
+                        <option value="living-room">Вітальня</option>
+                        <option value="bedroom">Спальня</option>
+                        <option value="kids-room">Дитяча</option>
+                        <option value="kitchen">Кухня</option>
+                        <option value="bathroom">Ванна</option>
+                        <option value="hallway">Передпокій</option>
+                        <option value="toilet">Санвузол</option>
+                        <option value="balcony">Балкон</option>
+                        <option value="studio">Квартира-студія</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="message">Коментар</label>
+                    <textarea id="message" class="form-textarea" placeholder="Розкажіть про ваш проєкт..."></textarea>
+                </div>
+
+                <button type="submit" class="form-submit">Відправити заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Housing Listing Cards Section -->
+    <section class="housing-section">
+        <div class="wrapper">
+            <div class="housing-header">
+                <h2 class="housing-header-title">Featured Properties</h2>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <div class="housing-header-cell">
+                        <span>📍</span>
+                        <span>Premium Location</span>
+                    </div>
+                    <div class="housing-header-cell">
+                        <span>⭐</span>
+                        <span>Top Rated</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="housing-grid" id="housingGrid">
+                <!-- Cards will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+    <script>
+        const categories = [
+            {
+                id: 'living-room',
+                name: 'Вітальня',
+                icon: '🛋️',
+                projects: [
+                    {
+                        title: 'Сучасна вітальня з натяжною стелею',
+                        specs: { ceiling: 'Двохрівнева натяжна стеля', area: '32 м²', type: 'Ремонт під ключ', date: 'Листопад 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '145 000 ₴',
+                        testimonial: 'Професійна команда виконала роботу швидко і якісно. Всі деталі обговорювались заздалегідь, без неприємних сюрпризів.'
+                    },
+                    {
+                        title: 'Класична вітальня з камінною зоною',
+                        specs: { ceiling: 'Ліпнина + натяжна стеля', area: '38 м²', type: 'Дизайнерський ремонт', date: 'Жовтень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '215 000 ₴',
+                        testimonial: 'Елегантний класичний інтер\'єр з преміальними матеріалами. Камін став окрасою всієї квартири.'
+                    }
+                ]
+            },
+            {
+                id: 'bedroom',
+                name: 'Спальня',
+                icon: '🛏️',
+                projects: [
+                    {
+                        title: 'Мінімалістична спальня в скандинавському стилі',
+                        specs: { ceiling: 'Матова натяжна стеля', area: '18 м²', type: 'Косметичний ремонт', date: 'Жовтень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1616594266886-f26c85ba3229?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '92 000 ₴',
+                        testimonial: 'Результат перевершив очікування! Спальня виглядає як з обкладинки журналу. Дякуємо за увагу до деталей.'
+                    },
+                    {
+                        title: 'Розкішна спальня з гардеробною зоною',
+                        specs: { ceiling: 'Багаторівнева система освітлення', area: '25 м²', type: 'Ремонт преміум', date: 'Вересень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1560185127-6a8a8c0a7e7c?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1615873968403-89e068629265?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '168 000 ₴',
+                        testimonial: 'Гардеробна влаштована ідеально, а спальна зона створює атмосферу справжнього відпочинку.'
+                    }
+                ]
+            },
+            {
+                id: 'kids-room',
+                name: 'Дитяча',
+                icon: '🎨',
+                projects: [
+                    {
+                        title: 'Яскрава дитяча кімната з тематичним дизайном',
+                        specs: { ceiling: 'Зоряне небо з підсвіткою', area: '15 м²', type: 'Дизайнерський ремонт', date: 'Вересень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1611967164521-abae8c21a0a9?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1596298564200-287d83d84ef6?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '110 000 ₴',
+                        testimonial: 'Діти в захваті! Особливо їм подобається стеля зі зірками. Робота виконана охайно і в строк.'
+                    },
+                    {
+                        title: 'Дитяча для двох з окремими зонами',
+                        specs: { ceiling: 'Кольорова натяжна стеля', area: '20 м²', type: 'Функціональний ремонт', date: 'Серпень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1584622781867-f9347c8e1b0f?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '138 000 ₴',
+                        testimonial: 'Вдалося створити особистий простір для кожної дитини. Багато місця для зберігання іграшок і речей.'
+                    }
+                ]
+            },
+            {
+                id: 'kitchen',
+                name: 'Кухня',
+                icon: '🍳',
+                projects: [
+                    {
+                        title: 'Сучасна кухня-студія з островом',
+                        specs: { ceiling: 'Гіпсокартон + LED підсвітка', area: '28 м²', type: 'Капітальний ремонт', date: 'Серпень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '185 000 ₴',
+                        testimonial: 'Кухня стала центром нашої оселі. Планування ідеальне, всі комунікації сховані акуратно.'
+                    },
+                    {
+                        title: 'Компактна кухня в стилі лофт',
+                        specs: { ceiling: 'Індустріальна стеля з трубами', area: '14 м²', type: 'Авторський дизайн', date: 'Липень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop', isVideo: true },
+                            { url: 'https://images.unsplash.com/photo-1565183928294-7d22f344c7b9?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '125 000 ₴',
+                        testimonial: 'Неймовірний стиль! Навіть невелика кухня виглядає просторо та сучасно.'
+                    }
+                ]
+            },
+            {
+                id: 'bathroom',
+                name: 'Ванна',
+                icon: '🛁',
+                projects: [
+                    {
+                        title: 'Розкішна ванна кімната з мармуром',
+                        specs: { ceiling: 'Вологостійка натяжна стеля', area: '12 м²', type: 'Ремонт преміум класу', date: 'Липень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1597218868981-1b68e15f0065?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '135 000 ₴',
+                        testimonial: 'Спа-атмосфера вдома! Гідроізоляція виконана ідеально, жодних протікань.'
+                    },
+                    {
+                        title: 'Мінімалістична ванна з душовою кабіною',
+                        specs: { ceiling: 'Реєчна алюмінієва стеля', area: '8 м²', type: 'Функціональний ремонт', date: 'Червень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '95 000 ₴',
+                        testimonial: 'Ідеальне поєднання функціональності та стилю. Все необхідне на своїх місцях.'
+                    }
+                ]
+            },
+            {
+                id: 'hallway',
+                name: 'Передпокій',
+                icon: '🚪',
+                projects: [
+                    {
+                        title: 'Функціональний передпокій з системою зберігання',
+                        specs: { ceiling: 'Тканинна натяжна стеля', area: '8 м²', type: 'Косметичний ремонт', date: 'Червень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '58 000 ₴',
+                        testimonial: 'Компактно і зручно. Вдалося вмістити всю систему зберігання в невеликому просторі.'
+                    },
+                    {
+                        title: 'Просторий передпокій з дзеркальними фасадами',
+                        specs: { ceiling: 'Гіпсокартон з нішами', area: '12 м²', type: 'Дизайнерський ремонт', date: 'Травень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1602872030219-ad2b9a54315c?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1549517045-bc93de075e53?w=400&h=300&fit=crop', isVideo: true },
+                            { url: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '85 000 ₴',
+                        testimonial: 'Дзеркала візуально збільшили простір вдвічі. Дуже зручно і стильно.'
+                    }
+                ]
+            },
+            {
+                id: 'toilet',
+                name: 'Санвузол',
+                icon: '🚽',
+                projects: [
+                    {
+                        title: 'Компактний санвузол у сучасному стилі',
+                        specs: { ceiling: 'Реєчна стеля з вентиляцією', area: '4 м²', type: 'Капітальний ремонт', date: 'Травень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1595514535116-2b6e12c4c0a1?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '45 000 ₴',
+                        testimonial: 'Максимум функціональності на мінімальній площі. Все продумано до дрібниць.'
+                    },
+                    {
+                        title: 'Санвузол з інсталяцією та плиткою під камінь',
+                        specs: { ceiling: 'Панельна стеля білий глянець', area: '3.5 м²', type: 'Євроремонт', date: 'Квітень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1603039994665-c0cc7565ec93?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1562880399-eef4f2dc2e0b?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '52 000 ₴',
+                        testimonial: 'Інсталяція економить місце, а плитка виглядає дорого. Чудова робота!'
+                    }
+                ]
+            },
+            {
+                id: 'balcony',
+                name: 'Балкон',
+                icon: '🪟',
+                projects: [
+                    {
+                        title: 'Утеплений балкон-кабінет',
+                        specs: { ceiling: 'Пластикові панелі з утепленням', area: '6 м²', type: 'Ремонт + утеплення', date: 'Квітень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '72 000 ₴',
+                        testimonial: 'Тепло навіть взимку! Тепер це мій улюблений робочий куточок.'
+                    },
+                    {
+                        title: 'Балкон-вітальня з панорамним склінням',
+                        specs: { ceiling: 'Дерев\'яна вагонка', area: '8 м²', type: 'Повний ремонт з розширенням', date: 'Березень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '115 000 ₴',
+                        testimonial: 'З панорамними вікнами балкон перетворився на окрему кімнату. Улюблене місце для ранкової кави!'
+                    }
+                ]
+            },
+            {
+                id: 'studio',
+                name: 'Квартира-студія',
+                icon: '🏠',
+                projects: [
+                    {
+                        title: 'Повний ремонт квартири-студії 45м²',
+                        specs: { ceiling: 'Комбіновані стелі по зонах', area: '45 м²', type: 'Під ключ з дизайном', date: 'Березень 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1560185127-6a7a6c6a2e18?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1556020685-89a8ff4c5c7f?w=400&h=300&fit=crop', isVideo: true }
+                        ],
+                        price: '320 000 ₴',
+                        testimonial: 'Комплексний підхід - від планування до останнього гвіздка. Квартира стала набагато просторішою.'
+                    },
+                    {
+                        title: 'Студія 32м² в сучасному мінімалізмі',
+                        specs: { ceiling: 'Натяжна стеля з точковим освітленням', area: '32 м²', type: 'Повний ремонт', date: 'Лютий 2024' },
+                        images: [
+                            { url: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop', isVideo: false, large: true },
+                            { url: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop', isVideo: false },
+                            { url: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=400&h=300&fit=crop', isVideo: false }
+                        ],
+                        price: '245 000 ₴',
+                        testimonial: 'Мінімалізм не значить порожньо - кожен метр використано з розумом. Функціонально і красиво!'
+                    }
+                ]
+            }
+        ];
+
+        let currentCategoryId = categories[0].id;
+
+        function renderCategories() {
+            const menuEl = document.getElementById('categoryMenu');
+            menuEl.innerHTML = categories.map(cat => `
+                <button class="category-item ${cat.id === currentCategoryId ? 'active' : ''}" 
+                        data-id="${cat.id}">
+                    <span class="category-icon">${cat.icon}</span>
+                    <span>${cat.name}</span>
+                </button>
+            `).join('');
+
+            document.querySelectorAll('.category-item').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    if (btn.dataset.id !== currentCategoryId) {
+                        switchCategory(btn.dataset.id);
+                    }
+                });
+            });
+        }
+
+        function switchCategory(categoryId) {
+            const container = document.getElementById('projectsContainer');
+            container.classList.add('transitioning');
+
+            setTimeout(() => {
+                currentCategoryId = categoryId;
+                renderProjects();
+                renderCategories();
+                
+                setTimeout(() => {
+                    container.classList.remove('transitioning');
+                }, 50);
+            }, 250);
+        }
+
+        function renderProjects() {
+            const category = categories.find(c => c.id === currentCategoryId);
+            if (!category) return;
+
+            const containerEl = document.getElementById('projectsContainer');
+            
+            containerEl.innerHTML = category.projects.map(project => {
+                const specsLabels = {
+                    ceiling: 'Тип стелі',
+                    area: 'Площа',
+                    type: 'Тип робіт',
+                    date: 'Дата завершення'
+                };
+
+                const specsHTML = Object.entries(project.specs)
+                    .map(([label, value]) => `
+                        <div class="spec-item">
+                            <div class="spec-label">${specsLabels[label]}</div>
+                            <div class="spec-value">${value}</div>
+                        </div>
+                    `).join('');
+
+                const galleryHTML = project.images
+                    .map(img => `
+                        <div class="gallery-item ${img.large ? 'large' : ''}">
+                            <img src="${img.url}" alt="Фото проєкту">
+                            ${img.isVideo ? '<div class="play-button"></div>' : ''}
+                        </div>
+                    `).join('');
+
+                return `
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h2 class="project-title">${project.title}</h2>
+                            <div class="project-specs">${specsHTML}</div>
+                        </div>
+
+                        <div class="project-gallery">${galleryHTML}</div>
+
+                        <div class="price-block">
+                            <div class="price-label">Вартість проєкту</div>
+                            <div class="price-value">${project.price}</div>
+                            <div class="price-note">Залежно від обраних матеріалів</div>
+                        </div>
+
+                        <div class="testimonial">
+                            <div class="testimonial-photo">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop" alt="Бригадир">
+                            </div>
+                            <div class="testimonial-content">
+                                <div class="testimonial-name">Олександр Петренко</div>
+                                <div class="testimonial-role">Бригадир</div>
+                                <div class="testimonial-text">${project.testimonial}</div>
+                            </div>
+                        </div>
+
+                        <button class="view-all-btn order-btn">Замовити ремонт</button>
+                    </div>
+                `;
+            }).join('');
+
+            // Add event listeners to all order buttons
+            document.querySelectorAll('.order-btn').forEach(btn => {
+                btn.addEventListener('click', openModal);
+            });
+        }
+
+        const modal = document.getElementById('orderModal');
+        const closeBtn = document.getElementById('closeModal');
+        const orderForm = document.getElementById('orderForm');
+
+        function openModal() {
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        closeBtn.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        orderForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                roomType: document.getElementById('roomType').value,
+                message: document.getElementById('message').value
+            };
+
+            console.log('Form submitted:', formData);
+            
+            alert('Дякуємо! Ваша заявка прийнята. Ми зв\'яжемося з вами найближчим часом.');
+            
+            orderForm.reset();
+            closeModal();
+        });
+
+        // Catalog data
+        const catalogData = {
+            todos: [
+                { id: 1, title: 'Lorem Apartamento 1', image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '85 m²' },
+                { id: 2, title: 'Lorem Casa 1', image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Casa', area: '120 m²' },
+                { id: 3, title: 'Lorem Comercio 1', image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '200 m²' },
+                { id: 4, title: 'Lorem Apartamento 2', image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '92 m²' },
+                { id: 5, title: 'Lorem Casa 2', image: 'https://images.unsplash.com/photo-1611967164521-abae8c21a0a9?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Casa', area: '150 m²' },
+                { id: 6, title: 'Lorem Comercio 2', image: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '180 m²' },
+                { id: 7, title: 'Lorem Apartamento 3', image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Apartamento', area: '78 m²' },
+                { id: 8, title: 'Lorem Casa 3', image: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '135 m²' }
+            ],
+            apartamentos: [
+                { id: 10, title: 'Lorem Apartamento A', image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '88 m²' },
+                { id: 11, title: 'Lorem Apartamento B', image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '95 m²' },
+                { id: 12, title: 'Lorem Apartamento C', image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Apartamento', area: '72 m²' },
+                { id: 13, title: 'Lorem Apartamento D', image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '105 m²' },
+                { id: 14, title: 'Lorem Apartamento E', image: 'https://images.unsplash.com/photo-1560185127-6a8a8c0a7e7c?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Apartamento', area: '68 m²' },
+                { id: 15, title: 'Lorem Apartamento F', image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '110 m²' },
+                { id: 16, title: 'Lorem Apartamento G', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '82 m²' },
+                { id: 17, title: 'Lorem Apartamento H', image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Apartamento', area: '76 m²' }
+            ],
+            casas: [
+                { id: 18, title: 'Lorem Casa A', image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Casa', area: '140 m²' },
+                { id: 19, title: 'Lorem Casa B', image: 'https://images.unsplash.com/photo-1611967164521-abae8c21a0a9?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '160 m²' },
+                { id: 20, title: 'Lorem Casa C', image: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '125 m²' },
+                { id: 21, title: 'Lorem Casa D', image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Casa', area: '155 m²' },
+                { id: 22, title: 'Lorem Casa E', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '145 m²' },
+                { id: 23, title: 'Lorem Casa F', image: 'https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '170 m²' },
+                { id: 24, title: 'Lorem Casa G', image: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Casa', area: '130 m²' }
+            ],
+            comercios: [
+                { id: 25, title: 'Lorem Comercio A', image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '220 m²' },
+                { id: 26, title: 'Lorem Comercio B', image: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '195 m²' },
+                { id: 27, title: 'Lorem Comercio C', image: 'https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Comercial', area: '250 m²' },
+                { id: 28, title: 'Lorem Comercio D', image: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '180 m²' },
+                { id: 29, title: 'Lorem Comercio E', image: 'https://images.unsplash.com/photo-1595514535116-2b6e12c4c0a1?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Comercial', area: '210 m²' },
+                { id: 30, title: 'Lorem Comercio F', image: 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '190 m²' },
+                { id: 31, title: 'Lorem Comercio G', image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '230 m²' },
+                { id: 32, title: 'Lorem Comercio H', image: 'https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Comercial', area: '205 m²' }
+            ],
+            terrenos: [
+                { id: 33, title: 'Lorem Terreno A', image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '500 m²' },
+                { id: 34, title: 'Lorem Terreno B', image: 'https://images.unsplash.com/photo-1574169208507-84376144848b?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '750 m²' },
+                { id: 35, title: 'Lorem Terreno C', image: 'https://images.unsplash.com/photo-1464146072230-91cabc968266?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Terreno', area: '1200 m²' },
+                { id: 36, title: 'Lorem Terreno D', image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '600 m²' },
+                { id: 37, title: 'Lorem Terreno E', image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Terreno', area: '850 m²' },
+                { id: 38, title: 'Lorem Terreno F', image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '950 m²' }
+            ],
+            oficinas: [
+                { id: 39, title: 'Lorem Oficina A', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '120 m²' },
+                { id: 40, title: 'Lorem Oficina B', image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '150 m²' },
+                { id: 41, title: 'Lorem Oficina C', image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Oficina', area: '95 m²' },
+                { id: 42, title: 'Lorem Oficina D', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '180 m²' },
+                { id: 43, title: 'Lorem Oficina E', image: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Oficina', area: '135 m²' },
+                { id: 44, title: 'Lorem Oficina F', image: 'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '165 m²' },
+                { id: 45, title: 'Lorem Oficina G', image: 'https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '145 m²' }
+            ],
+            garagens: [
+                { id: 46, title: 'Lorem Garagem A', image: 'https://images.unsplash.com/photo-1489924034176-2e678c29d4c6?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '25 m²' },
+                { id: 47, title: 'Lorem Garagem B', image: 'https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '30 m²' },
+                { id: 48, title: 'Lorem Garagem C', image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Garagem', area: '35 m²' },
+                { id: 49, title: 'Lorem Garagem D', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '28 m²' },
+                { id: 50, title: 'Lorem Garagem E', image: 'https://images.unsplash.com/photo-1564078516393-cf04bd966897?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Garagem', area: '40 m²' },
+                { id: 51, title: 'Lorem Garagem F', image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '32 m²' }
+            ],
+            penthouses: [
+                { id: 52, title: 'Lorem Penthouse A', image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '250 m²' },
+                { id: 53, title: 'Lorem Penthouse B', image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '280 m²' },
+                { id: 54, title: 'Lorem Penthouse C', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Penthouse', area: '320 m²' },
+                { id: 55, title: 'Lorem Penthouse D', image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '295 m²' },
+                { id: 56, title: 'Lorem Penthouse E', image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Penthouse', area: '310 m²' },
+                { id: 57, title: 'Lorem Penthouse F', image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '270 m²' },
+                { id: 58, title: 'Lorem Penthouse G', image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '305 m²' }
+            ]
+        };
+
+        let currentCatalogTab = 'todos';
+
+        function renderCatalog() {
+            const gridEl = document.getElementById('catalogGrid');
+            const items = catalogData[currentCatalogTab];
+
+            gridEl.innerHTML = items.map(item => `
+                <div class="catalog-card">
+                    <div class="catalog-card-image">
+                        <img src="${item.image}" alt="${item.title}">
+                        ${item.published ? '<div class="catalog-badge">Publicado</div>' : ''}
+                    </div>
+                    <div class="catalog-card-content">
+                        <h3 class="catalog-card-title">${item.title}</h3>
+                        <div class="catalog-card-info">
+                            <span class="catalog-info-badge info-status">${item.status}</span>
+                            <span class="catalog-info-badge info-type">${item.type}</span>
+                            <span class="catalog-info-badge info-area">${item.area}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Catalog tab switching
+        document.querySelectorAll('.catalog-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.catalog-tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                currentCatalogTab = tab.dataset.tab;
+                renderCatalog();
+            });
+        });
+
+        // Catalog contact button
+        document.getElementById('catalogContactBtn').addEventListener('click', openModal);
+
+        renderCategories();
+        renderProjects();
+        renderCatalog();
+
+        // Carousel functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const totalSlides = slides.length;
+
+        function renderCarouselDots() {
+            const dotsContainer = document.getElementById('carouselDots');
+            dotsContainer.innerHTML = Array.from({ length: totalSlides }, (_, i) => `
+                <div class="carousel-dot ${i === currentSlide ? 'active' : ''}" data-index="${i}"></div>
+            `).join('');
+
+            document.querySelectorAll('.carousel-dot').forEach(dot => {
+                dot.addEventListener('click', () => {
+                    goToSlide(parseInt(dot.dataset.index));
+                });
+            });
+        }
+
+        function goToSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            
+            document.querySelectorAll('.carousel-dot').forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            goToSlide((currentSlide + 1) % totalSlides);
+        }
+
+        function prevSlide() {
+            goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
+        }
+
+        document.getElementById('nextBtn').addEventListener('click', nextSlide);
+        document.getElementById('prevBtn').addEventListener('click', prevSlide);
+
+        renderCarouselDots();
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            const activeElement = document.activeElement;
+            const isCarouselFocused = document.querySelector('.video-carousel').contains(activeElement);
+            
+            if (isCarouselFocused) {
+                if (e.key === 'ArrowRight') nextSlide();
+                if (e.key === 'ArrowLeft') prevSlide();
+            }
+        });
+
+        // Touch swipe support
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.querySelector('.video-carousel-container').addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        document.querySelector('.video-carousel-container').addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            if (touchEndX < touchStartX - 50) nextSlide();
+            if (touchEndX > touchStartX + 50) prevSlide();
+        }
+
+        // Housing Cards Data
+        const housingListings = [
+            {
+                id: 1,
+                title: 'Modern Ceiling Suite',
+                image: 'https://images.unsplash.com/photo-1560185127-6a8a8c0a7e7c?w=400&h=300&fit=crop&q=80',
+                popular: true
+            },
+            {
+                id: 2,
+                title: 'Luxury Penthouse',
+                image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&h=300&fit=crop&q=80',
+                popular: true
+            },
+            {
+                id: 3,
+                title: 'Contemporary Loft',
+                image: 'https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=400&h=300&fit=crop&q=80',
+                popular: false
+            },
+            {
+                id: 4,
+                title: 'Elegant Apartment',
+                image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop&q=80',
+                popular: true
+            },
+            {
+                id: 5,
+                title: 'Minimalist Studio',
+                image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop&q=80',
+                popular: false
+            },
+            {
+                id: 6,
+                title: 'Designer Residence',
+                image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop&q=80',
+                popular: true
+            },
+            {
+                id: 7,
+                title: 'Sunlit Showroom',
+                image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop&q=80',
+                popular: false
+            },
+            {
+                id: 8,
+                title: 'Premium Workspace',
+                image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop&q=80',
+                popular: true
+            }
+        ];
+
+        function renderHousingCards() {
+            const gridEl = document.getElementById('housingGrid');
+            
+            gridEl.innerHTML = housingListings.map(property => `
+                <div class="housing-card">
+                    <div class="housing-card-image">
+                        <img src="${property.image}" alt="${property.title}">
+                        ${property.popular ? '<div class="housing-card-badge">Popular</div>' : ''}
+                    </div>
+                    <div class="housing-card-content">
+                        <h3 class="housing-card-title">${property.title}</h3>
+                        <div class="housing-card-actions">
+                            <button class="housing-action-btn" title="Call">
+                                <span class="housing-action-icon">☎️</span>
+                                <span>Call</span>
+                            </button>
+                            <button class="housing-action-btn" title="Chat">
+                                <span class="housing-action-icon">💬</span>
+                                <span>Chat</span>
+                            </button>
+                            <button class="housing-action-btn primary" title="Add to Favorites">
+                                <span class="housing-action-icon">♥</span>
+                                <span>Add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Initialize housing cards
+        renderHousingCards();
+        </script>
+        
+        <script src="./js/loader.js"></script>
+        <script src="./js/slider.js"></script>
+
+        <!-- Carousel Section: Peace of Mind -->
+        <!-- Feature Cards Section -->
+        <section class="features-section">
+        <div class="features-wrapper">
+           <div class="features-header">
+               <h2 class="features-title">Гарантии від нас</h2>
+               <p class="features-subtitle">Надійна захист ваших інтересів</p>
+           </div>
+           <div class="features-carousel">
+               <div class="features-track" id="featuresTrack">
+                   <div class="feature-card">
+                       <div class="feature-icon">
+                           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <path d="M16 2L4 8V16C4 24.8 16 30 16 30C16 30 28 24.8 28 16V8L16 2Z" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                               <path d="M12 16L14.5 18.5L20 13" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                           </svg>
+                        </div>
+                       <div class="feature-content">
+                           <h3 class="feature-title">От срыва обязательств</h3>
+                           <p class="feature-text">Наша компания завоевала репутацию более 20 лет. Всегда выполняем обязательства перед заказчиками в полном объеме.</p>
+                       </div>
+                    </div>
+
+                   <div class="feature-card">
+                       <div class="feature-icon">
+                           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <circle cx="16" cy="16" r="14" stroke="#dc2626" stroke-width="2"/>
+                               <path d="M16 8V16L20 20" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                           </svg>
+                        </div>
+                       <div class="feature-content">
+                           <h3 class="feature-title">От затянутых сроков</h3>
+                           <p class="feature-text">Точный график работ и своевременное завершение проекта. Каждый день выполняем запланированный объем работ.</p>
+                       </div>
+                    </div>
+
+                   <div class="feature-card">
+                       <div class="feature-icon">
+                           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <path d="M16 2C8.27 2 2 8.27 2 16C2 23.73 8.27 30 16 30C23.73 30 30 23.73 30 16C30 8.27 23.73 2 16 2Z" stroke="#dc2626" stroke-width="2"/>
+                               <path d="M11 19L14 22L21 12" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                           </svg>
+                        </div>
+                       <div class="feature-content">
+                           <h3 class="feature-title">От непредвиденных ситуаций</h3>
+                           <p class="feature-text">Полное страхование всех работ и материалов. В случае любых непредвиденных обстоятельств защищены ваши интересы.</p>
+                       </div>
+                    </div>
+
+                   <div class="feature-card">
+                       <div class="feature-icon">
+                           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <path d="M16 2C8.27 2 2 8.27 2 16C2 23.73 8.27 30 16 30C23.73 30 30 23.73 30 16C30 8.27 23.73 2 16 2Z" stroke="#dc2626" stroke-width="2"/>
+                               <path d="M16 10V16H22" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                           </svg>
+                        </div>
+                       <div class="feature-content">
+                           <h3 class="feature-title">24/7 поддержка</h3>
+                           <p class="feature-text">Постоянная связь с нашей командой в любое время. Готовы помочь, ответить на вопросы и решить проблемы оперативно.</p>
+                       </div>
+                    </div>
+
+                   <div class="feature-card">
+                       <div class="feature-icon">
+                           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <path d="M27 7H5C3.9 7 3 7.9 3 9V23C3 24.1 3.9 25 5 25H27C28.1 25 29 24.1 29 23V9C29 7.9 28.1 7 27 7Z" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                               <path d="M3 10H29" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                               <circle cx="7" cy="18" r="2" fill="#dc2626"/>
+                               <circle cx="15" cy="18" r="2" fill="#dc2626"/>
+                               <circle cx="23" cy="18" r="2" fill="#dc2626"/>
+                           </svg>
+                        </div>
+                       <div class="feature-content">
+                           <h3 class="feature-title">Гибкие платежи</h3>
+                           <p class="feature-text">Удобные варианты оплаты и рассрочка. Работаем с различными способами платежа для вашего удобства.</p>
+                       </div>
+                    </div>
+
+                   <div class="feature-card">
+                       <div class="feature-icon">
+                           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <path d="M16 2C8.27 2 2 8.27 2 16C2 23.73 8.27 30 16 30C23.73 30 30 23.73 30 16C30 8.27 23.73 2 16 2Z" stroke="#dc2626" stroke-width="2"/>
+                               <path d="M14 20L10 16L11.41 14.59L14 17.17L20.59 10.59L22 12L14 20Z" fill="#dc2626"/>
+                           </svg>
+                        </div>
+                       <div class="feature-content">
+                           <h3 class="feature-title">Высокое качество</h3>
+                           <p class="feature-text">Используем только лучшие материалы и проверенные технологии. Каждая работа проходит многоэтапный контроль качества.</p>
+                       </div>
+                    </div>
+               </div>
+           </div>
+        </div>
+        </section>
+
+        <!-- Video Reviews Slider Section -->
+    <section class="video-reviews-section">
+        <div class="video-reviews-wrapper">
+            <div class="video-reviews-header">
+                <h2 class="video-reviews-title">Видеоотзывы клиентов</h2>
+                <p class="video-reviews-subtitle">Смотрите отзывы наших довольных клиентов</p>
+            </div>
+
+            <div class="video-reviews-container">
+                <div class="video-reviews-slider">
+                    <div class="video-reviews-track">
+                        <!-- Video Review Card 1 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=340&fit=crop" alt="Video Review 1">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Иван Петров</div>
+                                <div class="video-review-role">Владелец квартиры</div>
+                                <div class="video-review-text">Потолок установили идеально! Качество работы превосходит ожидания, очень доволен результатом.</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 2 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=340&fit=crop" alt="Video Review 2">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Мария Сидорова</div>
+                                <div class="video-review-role">Дизайнер интерьеров</div>
+                                <div class="video-review-text">Профессиональный подход к работе, внимание к деталям и отличный сервис. Рекомендую всем!</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 3 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=340&fit=crop" alt="Video Review 3">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Александр Новиков</div>
+                                <div class="video-review-role">Руководитель проекта</div>
+                                <div class="video-review-text">Команда работает быстро и качественно. Были сложности, но все решили профессионально.</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 4 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=340&fit=crop" alt="Video Review 4">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Елена Романова</div>
+                                <div class="video-review-role">Домохозяйка</div>
+                                <div class="video-review-text">Квартира преобразилась! Потолок выглядит так красиво и светло. Спасибо за отличную работу!</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 5 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=340&fit=crop" alt="Video Review 5">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Константин Борисов</div>
+                                <div class="video-review-role">Бизнесмен</div>
+                                <div class="video-review-text">Отличный сервис и быстрое выполнение работ. Цена доступная, качество высокое!</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 6 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=340&fit=crop" alt="Video Review 6">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Ольга Морозова</div>
+                                <div class="video-review-role">Преподаватель</div>
+                                <div class="video-review-text">Очень доволена результатом! Команда вежливая и ответственная, все сделали в срок.</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 7 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=340&fit=crop" alt="Video Review 7">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Виктор Смирнов</div>
+                                <div class="video-review-role">Инженер</div>
+                                <div class="video-review-text">Профессионалы своего дела! Учли все мои пожелания и предложили классные идеи.</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 8 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=340&fit=crop" alt="Video Review 8">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Анна Кузнецова</div>
+                                <div class="video-review-role">Менеджер</div>
+                                <div class="video-review-text">Работали аккуратно, без пыли и мусора. Результат превзошел все мои ожидания!</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 9 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=340&fit=crop" alt="Video Review 9">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Сергей Лебедев</div>
+                                <div class="video-review-role">Архитектор</div>
+                                <div class="video-review-text">С вами было приятно работать! Отличное качество и творческий подход к делу.</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 10 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=340&fit=crop" alt="Video Review 10">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Татьяна Волкова</div>
+                                <div class="video-review-role">Врач</div>
+                                <div class="video-review-text">Потолок красивый и экологичный. Спокойно рекомендую всем своим знакомым!</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 11 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=340&fit=crop" alt="Video Review 11">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Дмитрий Герасимов</div>
+                                <div class="video-review-role">Строитель</div>
+                                <div class="video-review-text">Отличная бригада! Знают свое дело и работают с душой. Спасибо большое!</div>
+                            </div>
+                        </div>
+
+                        <!-- Video Review Card 12 -->
+                        <div class="video-review-card">
+                            <div class="video-review-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=340&fit=crop" alt="Video Review 12">
+                                <div class="video-play-button">▶</div>
+                            </div>
+                            <div class="video-review-content">
+                                <div class="video-review-name">Людмила Павлова</div>
+                                <div class="video-review-role">Дизайнер</div>
+                                <div class="video-review-text">Работа выполнена на отлично! Все детали продуманы, качество на высоте!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-reviews-controls">
+                    <div class="video-reviews-arrows">
+                        <button class="video-reviews-arrow" id="prevVideoReviews"><img src="./img/arrow-left.png" alt=""></button>
+                        <button class="video-reviews-arrow" id="nextVideoReviews"><img src="./img/arrow-right.png" alt=""></button>
+                    </div>
+                    <span class="video-reviews-pagination"><span id="videoReviewsIndex">1</span> / <span id="videoReviewsTotal">4</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section-new">
+        <div class="testimonials-wrapper-new">
+            <div class="testimonials-header-new">
+                <h2 class="testimonials-title-new">People Love Living With Realtor</h2>
+                <p class="testimonials-subtitle-new">Aliquam lacinia diam quis lacus euismod</p>
+            </div>
+
+            <div class="testimonials-container-new">
+                <div class="testimonials-grid-new">
+                    <div class="testimonial-card-new">
+                        <div class="testimonial-avatar-new">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="Person">
+                        </div>
+                        <p class="testimonial-text-new">Тепер у Webflow можна додавати обводку для тексту</p>
+                        <p class="testimonial-name-new">МАРЧЕНКО Н.І</p>
+                    </div>
+
+                    <div class="testimonial-card-new">
+                        <div class="testimonial-avatar-new">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Person">
+                        </div>
+                        <p class="testimonial-text-new">Тепер у Webflow можна додавати обводку для тексту</p>
+                        <p class="testimonial-name-new">ІВАНОВ В.О</p>
+                    </div>
+
+                    <div class="testimonial-card-new">
+                        <div class="testimonial-avatar-new">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop" alt="Person">
+                        </div>
+                        <p class="testimonial-text-new">Тепер у Webflow можна додавати обводку для тексту</p>
+                        <p class="testimonial-name-new">ПЕТРЕНКО А.М</p>
+                    </div>
+                </div>
+
+                <div class="testimonials-nav-new">
+                    <button class="testimonials-arrow-new" id="prevTestimonial">←</button>
+                    <span class="testimonials-pagination-new"><span id="testimonialIndex">01</span> / 04</span>
+                    <button class="testimonials-arrow-new" id="nextTestimonial">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact and Footer Section -->
+    <section class="contact-footer-section">
+        <div class="footer-section-new">
+            <div class="footer-wrapper-new">
+                <!-- Left Column: Address, Contact, Hours -->
+                <div class="footer-column-left">
+                    <div class="footer-info-block">
+                        <div class="footer-block-title">📍 Адреса</div>
+                        <div class="footer-block-content">г. Днепр, ул. Европейская 5</div>
+                    </div>
+
+                    <div class="footer-info-block">
+                        <div class="footer-block-title">📞 Контакты</div>
+                        <div class="footer-block-content">
+                            <a href="tel:+380966773030">096 677-30-30</a><br>
+                            <a href="tel:+380956773030">095 677-30-30</a><br>
+                            <a href="tel:+380936773030">093 677-30-30</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-info-block">
+                        <div class="footer-block-title">🕐 Режим работы</div>
+                        <div class="footer-block-content">Ежедневно 9:00 - 21:00</div>
+                    </div>
+                </div>
+
+                <!-- Middle Column: Social Media -->
+                <div class="footer-column-middle">
+                    <div class="footer-column-title">Следите за нами</div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook">f</a>
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                        <a href="#" class="social-link" title="Twitter">𝕏</a>
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Site Links -->
+                <div class="footer-column-right">
+                    <div class="footer-column-title">Ссылки сайта</div>
+                    <div class="footer-links-column">
+                        <a href="#" class="footer-link-item">Style Guide</a>
+                        <a href="#" class="footer-link-item">Privacy Policy</a>
+                        <a href="#" class="footer-link-item">Terms of Service</a>
+                        <a href="#" class="footer-link-item">Licenses</a>
+                        <a href="#" class="footer-link-item">Cookies Settings</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright-text">
+                    © 2023 Ваша компанія | Designed by <a href="#">Vlad Ihnatov</a> - Powered by <a href="#">Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
