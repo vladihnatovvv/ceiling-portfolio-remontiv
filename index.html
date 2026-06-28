@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Портфоліо Ремонтів</title>
+    <title>Твоя Стеля | Натяжні стелі</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 
@@ -13,8 +13,7 @@
     <div class="page-loader" id="pageLoader">
         <div class="loader-content">
             <div class="loader-logo">
-                <span>🏠</span>
-                <span>Lunifer</span>
+                <img src="./img/logo.jpg" alt="Твоя Стеля">
             </div>
             <div class="loader-progress">
                 <div class="progress-bar"></div>
@@ -29,12 +28,11 @@
     <!-- Header -->
     <header class="header">
         <a href="#top" class="header-logo">
-            <span>🏠</span>
-            Lunifer
+            <img src="./img/logo.jpg" alt="Твоя Стеля">
         </a>
         <nav class="header-nav">
             <a href="#portfolio" class="header-nav-link">Портфоліо</a>
-            <a href="#properties" class="header-nav-link">Порівняння</a>
+            <a href="#properties" class="header-nav-link">Матеріали</a>
             <a href="#contact" class="header-nav-link">Контакти</a>
         </nav>
     </header>
@@ -45,8 +43,8 @@
         </div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h6 class="hero-title-slogan">Натяжні стелі під ключ</h1>
-            <h1 class="hero-title">Сучасні стелі для квартири, будинку чи комерційного простору з точним монтажем і чесним прорахунком.</h1>
+            <h6 class="hero-title-slogan">Твоя Стеля</h6>
+            <h1 class="hero-title">Натяжні стелі під ключ у Білій Церкві, Фастові, Василькові та по Київській області з безкоштовним заміром і чесним прорахунком.</h1>
             <div class="hero-buttons">
                 <a href="#contact" class="hero-btn primary order-trigger">Консультація</a>
                 <a href="#properties" class="hero-btn secondary">Прорахувати ціну</a>
@@ -62,16 +60,16 @@
 
         <section class="catalog-section">
             <div class="catalog-header">
-                <h2 class="catalog-title">Каталог об'єктів нерухомості</h2>
+                <h2 class="catalog-title">Каталог рішень для стелі</h2>
                 <div class="catalog-tabs">
                     <button class="catalog-tab active" data-tab="todos">Усі</button>
-                    <button class="catalog-tab" data-tab="apartamentos">Квартири</button>
-                    <button class="catalog-tab" data-tab="casas">Будинки</button>
-                    <button class="catalog-tab" data-tab="comercios">Комерція</button>
-                    <button class="catalog-tab" data-tab="terrenos">Ділянки</button>
-                    <button class="catalog-tab" data-tab="oficinas">Офіси</button>
-                    <button class="catalog-tab" data-tab="garagens">Гаражі</button>
-                    <button class="catalog-tab" data-tab="penthouses">Пентхауси</button>
+                    <button class="catalog-tab" data-tab="matte">Матові</button>
+                    <button class="catalog-tab" data-tab="satin">Сатинові</button>
+                    <button class="catalog-tab" data-tab="glossy">Глянцеві</button>
+                    <button class="catalog-tab" data-tab="shadow">Тіньові</button>
+                    <button class="catalog-tab" data-tab="floating">Парящі</button>
+                    <button class="catalog-tab" data-tab="multi">Багаторівневі</button>
+                    <button class="catalog-tab" data-tab="light">Освітлення</button>
                 </div>
             </div>
 
@@ -89,8 +87,8 @@
         <section class="promo-section">
             <div class="promo-block">
                 <div class="promo-content">
-                    <h2>Шинопровід у подарунок при замовленні стелі</h2>
-                    <p>Спеціальна пропозиція: при замовленні натяжної стелі ви отримуєте систему трекового освітлення в подарунок. Якісне світло і сучасний дизайн для вашого інтерʼєру.</p>
+                    <h2>Акція: натяжні стелі від 320 грн/м²</h2>
+                    <p>Базова ціна від 350 грн/м², а зараз діє акційна пропозиція від 320 грн/м². Виїзд на замір та консультація безкоштовні.</p>
                     <form class="promo-form" id="promoForm">
                         <input type="text" class="promo-input" id="promoName" placeholder="Ваше ім'я" required>
                         <input type="tel" class="promo-input" id="promoPhone" placeholder="Телефон" required>
@@ -100,83 +98,58 @@
                 </div>
                 <div class="promo-image">
                     <div class="promo-image-icon">💡</div>
-                    <p>Сучасна система трекового освітлення для будь-якого приміщення</p>
+                    <p>Матові, сатинові, глянцеві, парящі, тіньові та багаторівневі стелі під ваш інтерʼєр</p>
                 </div>
             </div>
         </section>
 
         <section class="housing-section" id="properties">
             <div class="housing-header">
-                <h2 class="housing-title">Порівняння варіантів стель</h2>
-                <p class="housing-subtitle">Оберіть оптимальне рішення для вашого простору</p>
+                <h2 class="housing-title">Типи стель і що ми монтуємо</h2>
+                <p class="housing-subtitle">Тільки актуальні для вашої команди рішення без зайвих шаблонних блоків</p>
             </div>
 <div class="housing-table-wrapper">
     <div class="housing-table">
         <div class="housing-header-row">
-            <div class="housing-header-cell">LumFer <span style="font-size: 12px;background-color: #E80403;border-radius: 6px;padding: 4px 11px;">Преміум</span></div>
-            <div class="housing-header-cell">Teqtum Euro</div>
-            <div class="housing-header-cell">Bauf <span style="font-size: 12px;background-color: #E80403;border-radius: 6px;padding: 4px 11px;">Преміум</span></div>
-            <div class="housing-header-cell">MSD Premium <span style="font-size: 12px;background-color: #1a1a1a;border-radius: 6px;padding: 4px 11px;">Преміум</span></div>
+            <div class="housing-header-cell">Тип стелі</div>
+            <div class="housing-header-cell">Де підходить</div>
+            <div class="housing-header-cell">Додатково</div>
+            <div class="housing-header-cell">Умови</div>
         </div>
 
         <div class="housing-row">
-            <div class="housing-cell value">Німеччина</div>
-            <div class="housing-cell value">Німеччина</div>
-            <div class="housing-cell value">Німеччина</div>
-            <div class="housing-cell value">Китай</div>
+            <div class="housing-cell value">Матові, сатинові, глянцеві</div>
+            <div class="housing-cell value">Квартири, будинки, комерція</div>
+            <div class="housing-cell value">Люстри, світильники, бра</div>
+            <div class="housing-cell value">Від 350 грн/м²</div>
         </div>
 
         <div class="housing-row">
-            <div class="housing-cell value">Мат, сатин, глянець</div>
-            <div class="housing-cell value">Мат, сатин, глянець</div>
-            <div class="housing-cell value">Мат</div>
-            <div class="housing-cell value">Мат, сатин, глянець</div>
-        </div>
-        <div class="housing-row">
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span> 3,05/4,5 м</div>
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>4,5 м</div>
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>3,2/4,5 м</div>
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/third.svg" alt=""></span>3,2 м/5 м</div>
+            <div class="housing-cell value">Парящі та тіньові</div>
+            <div class="housing-cell value">Сучасні інтерʼєри, TV-зони, коридори</div>
+            <div class="housing-cell value">LED-підсвітка, світлові лінії</div>
+            <div class="housing-cell value">Після заміру</div>
         </div>
 
         <div class="housing-row">
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,33 мм</div>
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,22 мм</div>
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,23/0,27 мм</div>
-            <div style="gap: 10px;" class="housing-cell value"><span><img src="./img/fourth.png" alt=""></span>0,18 мм</div>
+            <div class="housing-cell value">Багаторівневі</div>
+            <div class="housing-cell value">Кухні-студії, сходи, великі кімнати</div>
+            <div class="housing-cell value">Магнітні треки, світлові бокси</div>
+            <div class="housing-cell value">Індивідуальний проєкт</div>
         </div>
 
         <div class="housing-row">
-            <div class="housing-cell value">Преміум</div>
-            <div class="housing-cell value">Преміум</div>
-            <div class="housing-cell value">Стандарт</div>
-            <div class="housing-cell value">Стандарт</div>
+            <div class="housing-cell value">Сервіс і додаткові роботи</div>
+            <div class="housing-cell value">Ремонт стель, злив води, заміна світла</div>
+            <div class="housing-cell value">Накладні та приховані карнизи</div>
+            <div class="housing-cell value">Безкоштовний замір</div>
         </div>
+
         <div class="housing-row">
-            <div class="housing-cell description">Переваги: двокомпонентне
-                полотно, підвищена еластичність і
-                міцність, не займається при
-                контакті з вогнем</div>
-            <div class="housing-cell description">Переваги: підвищена еластичність
-                і міцність, негорючий матеріал,
-                захист від плісняви</div>
-            <div class="housing-cell description">Переваги: захист від плісняви,
-                захист від підробок</div>
-            <div class="housing-cell description">Переваги: перевірка
-                на справжність</div>
-        </div>
-        <div class="housing-row">
-            <div class="housing-cell description">Екологічність: ідеально підходить для
-                дитячих і спалень,
-                європейський сертифікат якості,
-                перевірка на справжність</div>
-            <div class="housing-cell description">Екологічність: ідеально підходить для
-                дитячих і спалень,
-                європейський сертифікат якості,
-                перевірка на справжність</div>
-            <div class="housing-cell description">Екологічність: безпечно для дитячих і спалень, європейські
-                сертифікати якості</div>
-            <div class="housing-cell description">Екологічність: європейські сертифікати якості</div>
+            <div class="housing-cell description">Працюємо чисто, швидко і через договір. Підбираємо рішення під конкретне приміщення, а не за шаблоном.</div>
+            <div class="housing-cell description">Працюємо по Білій Церкві, Фастову, Василькову та по всій Київській області.</div>
+            <div class="housing-cell description">Монтуємо накладні, утоплені, врізні світильники, магнітні треки, точки, бокси та інші типи освітлення.</div>
+            <div class="housing-cell description">Акційна ціна від 320 грн/м², гарантія 12 років, замір і консультація безкоштовні.</div>
         </div>
     </div>
 </div>
@@ -236,15 +209,15 @@
     <section class="housing-section">
         <div class="wrapper">
             <div class="housing-header">
-                <h2 class="housing-header-title">Рекомендовані проєкти</h2>
+                <h2 class="housing-header-title">Додаткові послуги</h2>
                 <div style="display: flex; gap: 12px; flex-wrap: wrap;">
                     <div class="housing-header-cell">
                         <span>📍</span>
-                        <span>Преміальна локація</span>
+                        <span>Київська область</span>
                     </div>
                     <div class="housing-header-cell">
                         <span>⭐</span>
-                        <span>Високий рейтинг</span>
+                        <span>5 років досвіду</span>
                     </div>
                 </div>
             </div>
@@ -258,262 +231,155 @@
         const categories = [
             {
                 id: 'living-room',
-                name: 'Вітальня',
+                name: 'Вітальні',
                 icon: '🛋️',
                 projects: [
                     {
-                        title: 'Сучасна вітальня з натяжною стелею',
-                        specs: { ceiling: 'Двохрівнева натяжна стеля', area: '32 м²', type: 'Ремонт під ключ', date: 'Листопад 2024' },
+                        title: 'Простора вітальня з лінійним освітленням',
+                        specs: { ceiling: 'Матова натяжна стеля з трековим світлом', area: '34 м²', type: 'Монтаж під ключ', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=300&fit=crop', isVideo: false }
+                            { url: './img/portfolio-09.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-03.jpg', isVideo: false }
                         ],
-                        price: '145 000 ₴',
-                        testimonial: 'Професійна команда виконала роботу швидко і якісно. Всі деталі обговорювались заздалегідь, без неприємних сюрпризів.'
-                    },
-                    {
-                        title: 'Класична вітальня з камінною зоною',
-                        specs: { ceiling: 'Ліпнина + натяжна стеля', area: '38 м²', type: 'Дизайнерський ремонт', date: 'Жовтень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?w=400&h=300&fit=crop', isVideo: true }
-                        ],
-                        price: '215 000 ₴',
-                        testimonial: 'Елегантний класичний інтер\'єр з преміальними матеріалами. Камін став окрасою всієї квартири.'
+                        price: 'від 56 000 ₴',
+                        testimonial: 'Чисті лінії, м\'яке підсвічування по периметру та акуратна інтеграція світильників формують преміальний вигляд простору.'
                     }
                 ]
             },
             {
                 id: 'bedroom',
-                name: 'Спальня',
+                name: 'Спальні',
                 icon: '🛏️',
                 projects: [
                     {
-                        title: 'Мінімалістична спальня в скандинавському стилі',
-                        specs: { ceiling: 'Матова натяжна стеля', area: '18 м²', type: 'Косметичний ремонт', date: 'Жовтень 2024' },
+                        title: 'Спальня з прихованою підсвіткою та акцентним світлом',
+                        specs: { ceiling: 'Матова стеля з LED-контуром', area: '19 м²', type: 'Монтаж + освітлення', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1616594266886-f26c85ba3229?w=400&h=300&fit=crop', isVideo: false }
+                            { url: './img/portfolio-06.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-01.jpg', isVideo: false }
                         ],
-                        price: '92 000 ₴',
-                        testimonial: 'Результат перевершив очікування! Спальня виглядає як з обкладинки журналу. Дякуємо за увагу до деталей.'
-                    },
-                    {
-                        title: 'Розкішна спальня з гардеробною зоною',
-                        specs: { ceiling: 'Багаторівнева система освітлення', area: '25 м²', type: 'Ремонт преміум', date: 'Вересень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1560185127-6a8a8c0a7e7c?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1615873968403-89e068629265?w=400&h=300&fit=crop', isVideo: true }
-                        ],
-                        price: '168 000 ₴',
-                        testimonial: 'Гардеробна влаштована ідеально, а спальна зона створює атмосферу справжнього відпочинку.'
+                        price: 'від 34 000 ₴',
+                        testimonial: 'Тепла контурна підсвітка створює затишок, а вся площина стелі лишається рівною, чистою та візуально легкою.'
                     }
                 ]
             },
             {
-                id: 'kids-room',
-                name: 'Дитяча',
-                icon: '🎨',
+                id: 'stairs',
+                name: 'Сходи',
+                icon: '🪜',
                 projects: [
                     {
-                        title: 'Яскрава дитяча кімната з тематичним дизайном',
-                        specs: { ceiling: 'Зоряне небо з підсвіткою', area: '15 м²', type: 'Дизайнерський ремонт', date: 'Вересень 2024' },
+                        title: 'Сходовий марш з контурною стелею та підсвіченими сходами',
+                        specs: { ceiling: 'Натяжна стеля з LED-периметром', area: '22 м²', type: 'Сходова зона', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1611967164521-abae8c21a0a9?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1596298564200-287d83d84ef6?w=400&h=300&fit=crop', isVideo: true }
+                            { url: './img/portfolio-02.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-10.jpg', isVideo: false }
                         ],
-                        price: '110 000 ₴',
-                        testimonial: 'Діти в захваті! Особливо їм подобається стеля зі зірками. Робота виконана охайно і в строк.'
-                    },
-                    {
-                        title: 'Дитяча для двох з окремими зонами',
-                        specs: { ceiling: 'Кольорова натяжна стеля', area: '20 м²', type: 'Функціональний ремонт', date: 'Серпень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1584622781867-f9347c8e1b0f?w=400&h=300&fit=crop', isVideo: false }
-                        ],
-                        price: '138 000 ₴',
-                        testimonial: 'Вдалося створити особистий простір для кожної дитини. Багато місця для зберігання іграшок і речей.'
+                        price: 'від 41 000 ₴',
+                        testimonial: 'Такі рішення підсилюють геометрію простору та роблять складні переходи між поверхами виразними і безпечними.'
                     }
                 ]
             },
             {
                 id: 'kitchen',
-                name: 'Кухня',
+                name: 'Кухні-студії',
                 icon: '🍳',
                 projects: [
                     {
-                        title: 'Сучасна кухня-студія з островом',
-                        specs: { ceiling: 'Гіпсокартон + LED підсвітка', area: '28 м²', type: 'Капітальний ремонт', date: 'Серпень 2024' },
+                        title: 'Кухня-вітальня з підсвіткою по периметру',
+                        specs: { ceiling: 'Матова стеля з вбудованими спотами', area: '31 м²', type: 'Кухня-студія', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=400&h=300&fit=crop', isVideo: false }
+                            { url: './img/portfolio-04.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-03.jpg', isVideo: false }
                         ],
-                        price: '185 000 ₴',
-                        testimonial: 'Кухня стала центром нашої оселі. Планування ідеальне, всі комунікації сховані акуратно.'
-                    },
-                    {
-                        title: 'Компактна кухня в стилі лофт',
-                        specs: { ceiling: 'Індустріальна стеля з трубами', area: '14 м²', type: 'Авторський дизайн', date: 'Липень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop', isVideo: true },
-                            { url: 'https://images.unsplash.com/photo-1565183928294-7d22f344c7b9?w=400&h=300&fit=crop', isVideo: false }
-                        ],
-                        price: '125 000 ₴',
-                        testimonial: 'Неймовірний стиль! Навіть невелика кухня виглядає просторо та сучасно.'
+                        price: 'від 59 000 ₴',
+                        testimonial: 'Підсвітка по контуру м\'яко об\'єднує кухню, їдальню та зону відпочинку в один цілісний інтер\'єр.'
                     }
                 ]
             },
             {
                 id: 'bathroom',
-                name: 'Ванна',
+                name: 'Санвузли',
                 icon: '🛁',
                 projects: [
                     {
-                        title: 'Розкішна ванна кімната з мармуром',
-                        specs: { ceiling: 'Вологостійка натяжна стеля', area: '12 м²', type: 'Ремонт преміум класу', date: 'Липень 2024' },
+                        title: 'Санвузол з вологостійкою стелею та м’яким контуром світла',
+                        specs: { ceiling: 'Вологостійке полотно', area: '9 м²', type: 'Ванна кімната', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1597218868981-1b68e15f0065?w=400&h=300&fit=crop', isVideo: true }
+                            { url: './img/portfolio-05.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-08.jpg', isVideo: false }
                         ],
-                        price: '135 000 ₴',
-                        testimonial: 'Спа-атмосфера вдома! Гідроізоляція виконана ідеально, жодних протікань.'
-                    },
+                        price: 'від 24 000 ₴',
+                        testimonial: 'У вологих приміщеннях натяжна стеля дає акуратний фініш, захищає вузли комунікацій і добре працює з прихованим світлом.'
+                    }
+                ]
+            },
+            {
+                id: 'glossy',
+                name: 'Глянцеві стелі',
+                icon: '✨',
+                projects: [
                     {
-                        title: 'Мінімалістична ванна з душовою кабіною',
-                        specs: { ceiling: 'Реєчна алюмінієва стеля', area: '8 м²', type: 'Функціональний ремонт', date: 'Червень 2024' },
+                        title: 'Глянцева стеля з контрастною лінією підсвітки',
+                        specs: { ceiling: 'Глянцеве полотно', area: '14 м²', type: 'Акцентне рішення', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400&h=300&fit=crop', isVideo: false }
+                            { url: './img/portfolio-07.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-08.jpg', isVideo: false }
                         ],
-                        price: '95 000 ₴',
-                        testimonial: 'Ідеальне поєднання функціональності та стилю. Все необхідне на своїх місцях.'
+                        price: 'від 27 000 ₴',
+                        testimonial: 'Глянець додає глибини, відбиває світло та візуально піднімає висоту приміщення навіть у компактних кімнатах.'
                     }
                 ]
             },
             {
                 id: 'hallway',
-                name: 'Передпокій',
+                name: 'Коридори',
                 icon: '🚪',
                 projects: [
                     {
-                        title: 'Функціональний передпокій з системою зберігання',
-                        specs: { ceiling: 'Тканинна натяжна стеля', area: '8 м²', type: 'Косметичний ремонт', date: 'Червень 2024' },
+                        title: 'Довгий коридор з лінійним світлом без зайвих швів',
+                        specs: { ceiling: 'Лінійні світильники вбудованого типу', area: '17 м²', type: 'Коридор і проходи', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=400&h=300&fit=crop', isVideo: false }
+                            { url: './img/portfolio-10.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-02.jpg', isVideo: false }
                         ],
-                        price: '58 000 ₴',
-                        testimonial: 'Компактно і зручно. Вдалося вмістити всю систему зберігання в невеликому просторі.'
-                    },
-                    {
-                        title: 'Просторий передпокій з дзеркальними фасадами',
-                        specs: { ceiling: 'Гіпсокартон з нішами', area: '12 м²', type: 'Дизайнерський ремонт', date: 'Травень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1602872030219-ad2b9a54315c?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1549517045-bc93de075e53?w=400&h=300&fit=crop', isVideo: true },
-                            { url: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=300&fit=crop', isVideo: false }
-                        ],
-                        price: '85 000 ₴',
-                        testimonial: 'Дзеркала візуально збільшили простір вдвічі. Дуже зручно і стильно.'
+                        price: 'від 29 000 ₴',
+                        testimonial: 'Для вузьких проходів такі стелі добре витягують перспективу й допомагають зробити простір візуально ширшим і чистішим.'
                     }
                 ]
             },
             {
-                id: 'toilet',
-                name: 'Санвузол',
-                icon: '🚽',
+                id: 'premium',
+                name: 'Преміум рішення',
+                icon: '🏡',
                 projects: [
                     {
-                        title: 'Компактний санвузол у сучасному стилі',
-                        specs: { ceiling: 'Реєчна стеля з вентиляцією', area: '4 м²', type: 'Капітальний ремонт', date: 'Травень 2024' },
+                        title: 'Комбіновані фактури з прихованою підсвіткою',
+                        specs: { ceiling: 'Індивідуальний проєкт освітлення', area: '27 м²', type: 'Преміум монтаж', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1595514535116-2b6e12c4c0a1?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=400&h=300&fit=crop', isVideo: false }
+                            { url: './img/portfolio-01.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-04.jpg', isVideo: false },
+                            { url: './img/portfolio-03.jpg', isVideo: false }
                         ],
-                        price: '45 000 ₴',
-                        testimonial: 'Максимум функціональності на мінімальній площі. Все продумано до дрібниць.'
-                    },
-                    {
-                        title: 'Санвузол з інсталяцією та плиткою під камінь',
-                        specs: { ceiling: 'Панельна стеля білий глянець', area: '3.5 м²', type: 'Євроремонт', date: 'Квітень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1603039994665-c0cc7565ec93?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1562880399-eef4f2dc2e0b?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=300&fit=crop', isVideo: true }
-                        ],
-                        price: '52 000 ₴',
-                        testimonial: 'Інсталяція економить місце, а плитка виглядає дорого. Чудова робота!'
+                        price: 'від 63 000 ₴',
+                        testimonial: 'Такі об\'єкти збираються навколо деталей: точний примик, рівне світло, акуратна геометрія і продумане поєднання матеріалів.'
                     }
                 ]
             },
             {
-                id: 'balcony',
-                name: 'Балкон',
-                icon: '🪟',
+                id: 'designer-light',
+                name: 'Дизайнерське світло',
+                icon: '💡',
                 projects: [
                     {
-                        title: 'Утеплений балкон-кабінет',
-                        specs: { ceiling: 'Пластикові панелі з утепленням', area: '6 м²', type: 'Ремонт + утеплення', date: 'Квітень 2024' },
+                        title: 'Стелі під дизайнерські підвісні та кільцеві світильники',
+                        specs: { ceiling: 'Посилені закладні під освітлення', area: '24 м²', type: 'Індивідуальне освітлення', date: 'Червень 2026' },
                         images: [
-                            { url: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=400&h=300&fit=crop', isVideo: true }
+                            { url: './img/portfolio-11.jpg', isVideo: false, large: true },
+                            { url: './img/portfolio-06.jpg', isVideo: false }
                         ],
-                        price: '72 000 ₴',
-                        testimonial: 'Тепло навіть взимку! Тепер це мій улюблений робочий куточок.'
-                    },
-                    {
-                        title: 'Балкон-вітальня з панорамним склінням',
-                        specs: { ceiling: 'Дерев\'яна вагонка', area: '8 м²', type: 'Повний ремонт з розширенням', date: 'Березень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop', isVideo: false }
-                        ],
-                        price: '115 000 ₴',
-                        testimonial: 'З панорамними вікнами балкон перетворився на окрему кімнату. Улюблене місце для ранкової кави!'
-                    }
-                ]
-            },
-            {
-                id: 'studio',
-                name: 'Квартира-студія',
-                icon: '🏠',
-                projects: [
-                    {
-                        title: 'Повний ремонт квартири-студії 45м²',
-                        specs: { ceiling: 'Комбіновані стелі по зонах', area: '45 м²', type: 'Під ключ з дизайном', date: 'Березень 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1560185127-6a7a6c6a2e18?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1556020685-89a8ff4c5c7f?w=400&h=300&fit=crop', isVideo: true }
-                        ],
-                        price: '320 000 ₴',
-                        testimonial: 'Комплексний підхід - від планування до останнього гвіздка. Квартира стала набагато просторішою.'
-                    },
-                    {
-                        title: 'Студія 32м² в сучасному мінімалізмі',
-                        specs: { ceiling: 'Натяжна стеля з точковим освітленням', area: '32 м²', type: 'Повний ремонт', date: 'Лютий 2024' },
-                        images: [
-                            { url: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop', isVideo: false, large: true },
-                            { url: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop', isVideo: false },
-                            { url: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=400&h=300&fit=crop', isVideo: false }
-                        ],
-                        price: '245 000 ₴',
-                        testimonial: 'Мінімалізм не значить порожньо - кожен метр використано з розумом. Функціонально і красиво!'
+                        price: 'від 38 000 ₴',
+                        testimonial: 'Ми готуємо стелю під нестандартні люстри та підвіси так, щоб світильник виглядав легко, а монтаж був надійним і чистим.'
                     }
                 ]
             }
@@ -602,16 +468,16 @@
 
                         <div class="testimonial">
                             <div class="testimonial-photo">
-                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop" alt="Бригадир">
+                                <img src="./img/logo.jpg" alt="Твоя Стеля">
                             </div>
                             <div class="testimonial-content">
-                                <div class="testimonial-name">Олександр Петренко</div>
-                                <div class="testimonial-role">Бригадир</div>
+                                <div class="testimonial-name">Команда «Твоя Стеля»</div>
+                                <div class="testimonial-role">Натяжні стелі під ключ</div>
                                 <div class="testimonial-text">${project.testimonial}</div>
                             </div>
                         </div>
 
-                        <button class="view-all-btn order-btn">Замовити ремонт</button>
+                        <button class="view-all-btn order-btn">Замовити прорахунок</button>
                     </div>
                 `;
             }).join('');
@@ -697,7 +563,7 @@
 
             document.getElementById('name').value = promoName;
             document.getElementById('phone').value = promoPhone;
-            document.getElementById('message').value = 'Хочу отримати акційну пропозицію на натяжну стелю з шинопроводом у подарунок.';
+            document.getElementById('message').value = 'Хочу отримати акційну пропозицію на натяжну стелю та безкоштовний замір.';
 
             showFormMessage(promoFormMessage, 'Дані підставлено у форму. Завершіть заявку у вікні, що відкрилось.');
             openModal();
@@ -724,108 +590,52 @@
         // Catalog data
         const catalogData = {
             todos: [
-                { id: 1, title: 'Квартира 1', image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop', published: true, status: 'Доступно', type: 'Квартира', area: '85 м²' },
-                { id: 2, title: 'Будинок 1', image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=300&fit=crop', published: false, status: 'Заброньовано', type: 'Будинок', area: '120 м²' },
-                { id: 3, title: 'Комерція 1', image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&h=300&fit=crop', published: true, status: 'Доступно', type: 'Комерція', area: '200 м²' },
-                { id: 4, title: 'Квартира 2', image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop', published: true, status: 'Доступно', type: 'Квартира', area: '92 м²' },
-                { id: 5, title: 'Будинок 2', image: 'https://images.unsplash.com/photo-1611967164521-abae8c21a0a9?w=400&h=300&fit=crop', published: false, status: 'Продано', type: 'Будинок', area: '150 м²' },
-                { id: 6, title: 'Комерція 2', image: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400&h=300&fit=crop', published: true, status: 'Доступно', type: 'Комерція', area: '180 м²' },
-                { id: 7, title: 'Квартира 3', image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop', published: false, status: 'Заброньовано', type: 'Квартира', area: '78 м²' },
-                { id: 8, title: 'Будинок 3', image: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?w=400&h=300&fit=crop', published: true, status: 'Доступно', type: 'Будинок', area: '135 м²' }
+                { id: 1, title: 'Матові натяжні стелі', image: './img/portfolio-06.jpg', published: true, status: 'Безкоштовний замір', type: 'Класика', area: 'від 350 грн/м²' },
+                { id: 2, title: 'Сатинові стелі', image: './img/portfolio-01.jpg', published: true, status: 'Гарантія 12 років', type: 'Мʼякий блиск', area: 'під замовлення' },
+                { id: 3, title: 'Глянцеві стелі', image: './img/portfolio-07.jpg', published: true, status: 'Швидкий монтаж', type: 'Ефект глибини', area: 'від 350 грн/м²' },
+                { id: 4, title: 'Тіньові стелі', image: './img/portfolio-10.jpg', published: true, status: 'Чистовий монтаж', type: 'Сучасний стиль', area: 'після заміру' },
+                { id: 5, title: 'Парящі стелі', image: './img/portfolio-05.jpg', published: true, status: 'LED-підсвітка', type: 'Преміум рішення', area: 'після заміру' },
+                { id: 6, title: 'Багаторівневі стелі', image: './img/portfolio-03.jpg', published: true, status: 'Індивідуальний проєкт', type: 'Зонування простору', area: 'після заміру' },
+                { id: 7, title: 'Магнітні треки та лінії', image: './img/portfolio-09.jpg', published: true, status: 'Світлові рішення', type: 'Освітлення', area: 'після заміру' },
+                { id: 8, title: 'Стелі для санвузлів', image: './img/portfolio-08.jpg', published: true, status: 'Вологостійко', type: 'Практичність', area: 'від 350 грн/м²' }
             ],
-            apartamentos: [
-                { id: 10, title: 'Lorem Apartamento A', image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '88 m²' },
-                { id: 11, title: 'Lorem Apartamento B', image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '95 m²' },
-                { id: 12, title: 'Lorem Apartamento C', image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Apartamento', area: '72 m²' },
-                { id: 13, title: 'Lorem Apartamento D', image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '105 m²' },
-                { id: 14, title: 'Lorem Apartamento E', image: 'https://images.unsplash.com/photo-1560185127-6a8a8c0a7e7c?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Apartamento', area: '68 m²' },
-                { id: 15, title: 'Lorem Apartamento F', image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '110 m²' },
-                { id: 16, title: 'Lorem Apartamento G', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Apartamento', area: '82 m²' },
-                { id: 17, title: 'Lorem Apartamento H', image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Apartamento', area: '76 m²' }
+            matte: [
+                { id: 9, title: 'Матова стеля для спальні', image: './img/portfolio-06.jpg', published: true, status: 'Безкоштовний замір', type: 'Матова', area: 'від 350 грн/м²' },
+                { id: 10, title: 'Матова стеля для коридору', image: './img/portfolio-10.jpg', published: true, status: 'Договір', type: 'Матова', area: 'після заміру' }
             ],
-            casas: [
-                { id: 18, title: 'Lorem Casa A', image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Casa', area: '140 m²' },
-                { id: 19, title: 'Lorem Casa B', image: 'https://images.unsplash.com/photo-1611967164521-abae8c21a0a9?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '160 m²' },
-                { id: 20, title: 'Lorem Casa C', image: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '125 m²' },
-                { id: 21, title: 'Lorem Casa D', image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Casa', area: '155 m²' },
-                { id: 22, title: 'Lorem Casa E', image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '145 m²' },
-                { id: 23, title: 'Lorem Casa F', image: 'https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Casa', area: '170 m²' },
-                { id: 24, title: 'Lorem Casa G', image: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Casa', area: '130 m²' }
+            satin: [
+                { id: 11, title: 'Сатинова стеля з мʼяким світлом', image: './img/portfolio-01.jpg', published: true, status: 'Гарантія 12 років', type: 'Сатинова', area: 'після заміру' },
+                { id: 12, title: 'Сатинова стеля для вітальні', image: './img/portfolio-04.jpg', published: true, status: 'Чистовий монтаж', type: 'Сатинова', area: 'від 350 грн/м²' }
             ],
-            comercios: [
-                { id: 25, title: 'Lorem Comercio A', image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '220 m²' },
-                { id: 26, title: 'Lorem Comercio B', image: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '195 m²' },
-                { id: 27, title: 'Lorem Comercio C', image: 'https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Comercial', area: '250 m²' },
-                { id: 28, title: 'Lorem Comercio D', image: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '180 m²' },
-                { id: 29, title: 'Lorem Comercio E', image: 'https://images.unsplash.com/photo-1595514535116-2b6e12c4c0a1?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Comercial', area: '210 m²' },
-                { id: 30, title: 'Lorem Comercio F', image: 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '190 m²' },
-                { id: 31, title: 'Lorem Comercio G', image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Comercial', area: '230 m²' },
-                { id: 32, title: 'Lorem Comercio H', image: 'https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Comercial', area: '205 m²' }
+            glossy: [
+                { id: 13, title: 'Глянцева стеля з контуром світла', image: './img/portfolio-07.jpg', published: true, status: 'Преміум вигляд', type: 'Глянцева', area: 'після заміру' },
+                { id: 14, title: 'Глянець для компактного приміщення', image: './img/portfolio-08.jpg', published: true, status: 'Швидкий монтаж', type: 'Глянцева', area: 'від 350 грн/м²' }
             ],
-            terrenos: [
-                { id: 33, title: 'Lorem Terreno A', image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '500 m²' },
-                { id: 34, title: 'Lorem Terreno B', image: 'https://images.unsplash.com/photo-1574169208507-84376144848b?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '750 m²' },
-                { id: 35, title: 'Lorem Terreno C', image: 'https://images.unsplash.com/photo-1464146072230-91cabc968266?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Terreno', area: '1200 m²' },
-                { id: 36, title: 'Lorem Terreno D', image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '600 m²' },
-                { id: 37, title: 'Lorem Terreno E', image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Terreno', area: '850 m²' },
-                { id: 38, title: 'Lorem Terreno F', image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Terreno', area: '950 m²' }
+            shadow: [
+                { id: 15, title: 'Тіньова стеля для сучасного інтерʼєру', image: './img/portfolio-10.jpg', published: true, status: 'Сучасний стиль', type: 'Тіньова', area: 'після заміру' },
+                { id: 16, title: 'Тіньовий профіль у житловій зоні', image: './img/portfolio-09.jpg', published: true, status: 'Договір', type: 'Тіньова', area: 'після заміру' }
             ],
-            oficinas: [
-                { id: 39, title: 'Lorem Oficina A', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '120 m²' },
-                { id: 40, title: 'Lorem Oficina B', image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '150 m²' },
-                { id: 41, title: 'Lorem Oficina C', image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Oficina', area: '95 m²' },
-                { id: 42, title: 'Lorem Oficina D', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '180 m²' },
-                { id: 43, title: 'Lorem Oficina E', image: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Oficina', area: '135 m²' },
-                { id: 44, title: 'Lorem Oficina F', image: 'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '165 m²' },
-                { id: 45, title: 'Lorem Oficina G', image: 'https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Oficina', area: '145 m²' }
+            floating: [
+                { id: 17, title: 'Паряща стеля у ванній кімнаті', image: './img/portfolio-05.jpg', published: true, status: 'LED-підсвітка', type: 'Паряща', area: 'після заміру' },
+                { id: 18, title: 'Паряща стеля в зоні ТБ', image: './img/portfolio-01.jpg', published: true, status: 'Преміум рішення', type: 'Паряща', area: 'від 350 грн/м²' }
             ],
-            garagens: [
-                { id: 46, title: 'Lorem Garagem A', image: 'https://images.unsplash.com/photo-1489924034176-2e678c29d4c6?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '25 m²' },
-                { id: 47, title: 'Lorem Garagem B', image: 'https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '30 m²' },
-                { id: 48, title: 'Lorem Garagem C', image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Garagem', area: '35 m²' },
-                { id: 49, title: 'Lorem Garagem D', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '28 m²' },
-                { id: 50, title: 'Lorem Garagem E', image: 'https://images.unsplash.com/photo-1564078516393-cf04bd966897?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Garagem', area: '40 m²' },
-                { id: 51, title: 'Lorem Garagem F', image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Garagem', area: '32 m²' }
+            multi: [
+                { id: 19, title: 'Багаторівнева стеля для кухні-студії', image: './img/portfolio-04.jpg', published: true, status: 'Індивідуальний проєкт', type: 'Багаторівнева', area: 'після заміру' },
+                { id: 20, title: 'Складна геометрія для сходової клітки', image: './img/portfolio-02.jpg', published: true, status: 'Чистовий монтаж', type: 'Багаторівнева', area: 'після заміру' }
             ],
-            penthouses: [
-                { id: 52, title: 'Lorem Penthouse A', image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '250 m²' },
-                { id: 53, title: 'Lorem Penthouse B', image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '280 m²' },
-                { id: 54, title: 'Lorem Penthouse C', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop', published: false, status: 'Reservado', type: 'Penthouse', area: '320 m²' },
-                { id: 55, title: 'Lorem Penthouse D', image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '295 m²' },
-                { id: 56, title: 'Lorem Penthouse E', image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=300&fit=crop', published: false, status: 'Vendido', type: 'Penthouse', area: '310 m²' },
-                { id: 57, title: 'Lorem Penthouse F', image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '270 m²' },
-                { id: 58, title: 'Lorem Penthouse G', image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop', published: true, status: 'Disponível', type: 'Penthouse', area: '305 m²' }
+            light: [
+                { id: 21, title: 'Магнітні треки та врізні світильники', image: './img/portfolio-09.jpg', published: true, status: 'Світлові лінії', type: 'Освітлення', area: 'після заміру' },
+                { id: 22, title: 'Люстри, бра та точкове світло', image: './img/portfolio-11.jpg', published: true, status: 'Підбір під інтерʼєр', type: 'Освітлення', area: 'після заміру' }
             ]
         };
 
         let currentCatalogTab = 'todos';
 
-        const catalogTypeLabels = {
-            Apartamento: 'Квартира',
-            Casa: 'Будинок',
-            Comercial: 'Комерція',
-            Terreno: 'Ділянка',
-            Oficina: 'Офіс',
-            Garagem: 'Гараж',
-            Penthouse: 'Пентхаус'
-        };
-
-        const catalogStatusLabels = {
-            'Disponível': 'Доступно',
-            Reservado: 'Заброньовано',
-            Vendido: 'Продано'
-        };
+        const catalogTypeLabels = {};
+        const catalogStatusLabels = {};
 
         function localizeCatalogTitle(title) {
-            return title
-                .replace(/^Lorem\s+/, '')
-                .replace(/Apartamento/g, 'Квартира')
-                .replace(/Casa/g, 'Будинок')
-                .replace(/Comercio/g, 'Комерція')
-                .replace(/Terreno/g, 'Ділянка')
-                .replace(/Oficina/g, 'Офіс')
-                .replace(/Garagem/g, 'Гараж')
-                .replace(/Penthouse/g, 'Пентхаус');
+            return title;
         }
 
         function renderCatalog() {
@@ -836,7 +646,6 @@
                 <div class="catalog-card">
                     <div class="catalog-card-image">
                         <img src="${item.image}" alt="${localizeCatalogTitle(item.title)}">
-                        ${item.published ? '<div class="catalog-badge">Опубліковано</div>' : ''}
                     </div>
                     <div class="catalog-card-content">
                         <h3 class="catalog-card-title">${localizeCatalogTitle(item.title)}</h3>
@@ -867,138 +676,16 @@
         renderProjects();
         renderCatalog();
 
-        // Carousel functionality
-        let currentSlide = 0;
-        const slides = document.querySelectorAll('.carousel-slide');
-        const totalSlides = slides.length;
-        const nextSlideBtn = document.getElementById('nextBtn');
-        const prevSlideBtn = document.getElementById('prevBtn');
-        const carouselDots = document.getElementById('carouselDots');
-        const videoCarousel = document.querySelector('.video-carousel');
-        const videoCarouselContainer = document.querySelector('.video-carousel-container');
-
-        function renderCarouselDots() {
-            if (!carouselDots || !totalSlides) return;
-            carouselDots.innerHTML = Array.from({ length: totalSlides }, (_, i) => `
-                <div class="carousel-dot ${i === currentSlide ? 'active' : ''}" data-index="${i}"></div>
-            `).join('');
-
-            document.querySelectorAll('.carousel-dot').forEach(dot => {
-                dot.addEventListener('click', () => {
-                    goToSlide(parseInt(dot.dataset.index));
-                });
-            });
-        }
-
-        function goToSlide(index) {
-            if (!totalSlides) return;
-            slides.forEach((slide, i) => {
-                slide.classList.toggle('active', i === index);
-            });
-            
-            document.querySelectorAll('.carousel-dot').forEach((dot, i) => {
-                dot.classList.toggle('active', i === index);
-            });
-
-            currentSlide = index;
-        }
-
-        function nextSlide() {
-            if (!totalSlides) return;
-            goToSlide((currentSlide + 1) % totalSlides);
-        }
-
-        function prevSlide() {
-            if (!totalSlides) return;
-            goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
-        }
-
-        if (nextSlideBtn) nextSlideBtn.addEventListener('click', nextSlide);
-        if (prevSlideBtn) prevSlideBtn.addEventListener('click', prevSlide);
-
-        renderCarouselDots();
-
-        // Keyboard navigation
-        document.addEventListener('keydown', (e) => {
-            const activeElement = document.activeElement;
-            const isCarouselFocused = videoCarousel ? videoCarousel.contains(activeElement) : false;
-            
-            if (isCarouselFocused) {
-                if (e.key === 'ArrowRight') nextSlide();
-                if (e.key === 'ArrowLeft') prevSlide();
-            }
-        });
-
-        // Touch swipe support
-        let touchStartX = 0;
-        let touchEndX = 0;
-
-        if (videoCarouselContainer) {
-            videoCarouselContainer.addEventListener('touchstart', (e) => {
-                touchStartX = e.changedTouches[0].screenX;
-            });
-
-            videoCarouselContainer.addEventListener('touchend', (e) => {
-                touchEndX = e.changedTouches[0].screenX;
-                handleSwipe();
-            });
-        }
-
-        function handleSwipe() {
-            if (touchEndX < touchStartX - 50) nextSlide();
-            if (touchEndX > touchStartX + 50) prevSlide();
-        }
-
         // Housing Cards Data
         const housingListings = [
-            {
-                id: 1,
-                title: 'Сучасна стеля для люкс-простору',
-                image: 'https://images.unsplash.com/photo-1560185127-6a8a8c0a7e7c?w=400&h=300&fit=crop&q=80',
-                popular: true
-            },
-            {
-                id: 2,
-                title: 'Розкішний пентхаус',
-                image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&h=300&fit=crop&q=80',
-                popular: true
-            },
-            {
-                id: 3,
-                title: 'Сучасний лофт',
-                image: 'https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=400&h=300&fit=crop&q=80',
-                popular: false
-            },
-            {
-                id: 4,
-                title: 'Елегантна квартира',
-                image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=400&h=300&fit=crop&q=80',
-                popular: true
-            },
-            {
-                id: 5,
-                title: 'Мінімалістична студія',
-                image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop&q=80',
-                popular: false
-            },
-            {
-                id: 6,
-                title: 'Дизайнерська резиденція',
-                image: 'https://images.unsplash.com/photo-1618219740975-d40978bb7378?w=400&h=300&fit=crop&q=80',
-                popular: true
-            },
-            {
-                id: 7,
-                title: 'Світлий шоурум',
-                image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop&q=80',
-                popular: false
-            },
-            {
-                id: 8,
-                title: 'Преміальний робочий простір',
-                image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop&q=80',
-                popular: true
-            }
+            { id: 1, title: 'Приховані карнизи', image: './img/portfolio-06.jpg', popular: true },
+            { id: 2, title: 'Накладні карнизи', image: './img/portfolio-04.jpg', popular: false },
+            { id: 3, title: 'Монтаж люстр і бра', image: './img/portfolio-11.jpg', popular: true },
+            { id: 4, title: 'Світлові лінії та бокси', image: './img/portfolio-09.jpg', popular: true },
+            { id: 5, title: 'Магнітні треки', image: './img/portfolio-03.jpg', popular: true },
+            { id: 6, title: 'Точкове та врізне освітлення', image: './img/portfolio-05.jpg', popular: false },
+            { id: 7, title: 'Злив води та сервіс стелі', image: './img/portfolio-08.jpg', popular: false },
+            { id: 8, title: 'Ремонт і оновлення полотна', image: './img/portfolio-10.jpg', popular: true }
         ];
 
         function renderHousingCards() {
@@ -1013,7 +700,7 @@
                     <div class="housing-card-content">
                         <h3 class="housing-card-title">${property.title}</h3>
                         <div class="housing-card-actions">
-                            <button class="housing-action-btn" title="Подзвонити" data-action="call" data-phone="+380966773030">
+                            <button class="housing-action-btn" title="Подзвонити" data-action="call" data-phone="+380965125149">
                                 <span class="housing-action-icon">☎️</span>
                                 <span>Дзвінок</span>
                             </button>
@@ -1057,15 +744,14 @@
         </script>
         
         <script src="./js/loader.js"></script>
-        <script src="./js/slider.js"></script>
 
         <!-- Carousel Section: Peace of Mind -->
         <!-- Feature Cards Section -->
         <section class="features-section">
         <div class="features-wrapper">
            <div class="features-header">
-                <h2 class="features-title">Гарантії від нас</h2>
-               <p class="features-subtitle">Надійний захист ваших інтересів</p>
+                <h2 class="features-title">Чому обирають «Твоя Стеля»</h2>
+               <p class="features-subtitle">Практичні переваги для замовника без зайвих обіцянок</p>
            </div>
            <div class="features-carousel">
                <div class="features-track" id="featuresTrack">
@@ -1077,8 +763,8 @@
                            </svg>
                         </div>
                        <div class="feature-content">
-                           <h3 class="feature-title">Від зриву зобовʼязань</h3>
-                           <p class="feature-text">Наша компанія вибудовує репутацію понад 20 років. Ми завжди виконуємо зобовʼязання перед замовниками у повному обсязі.</p>
+                           <h3 class="feature-title">Працюємо через договір</h3>
+                           <p class="feature-text">Умови, матеріали та обсяг робіт фіксуємо заздалегідь, щоб замовник чітко розумів результат і вартість.</p>
                        </div>
                     </div>
 
@@ -1090,8 +776,8 @@
                            </svg>
                         </div>
                        <div class="feature-content">
-                           <h3 class="feature-title">Від затягнутих строків</h3>
-                           <p class="feature-text">Чіткий графік робіт і своєчасне завершення проєкту. Щодня виконуємо запланований обсяг робіт.</p>
+                           <h3 class="feature-title">Швидкий та чистовий монтаж</h3>
+                           <p class="feature-text">Працюємо акуратно, без зайвого бруду, і в більшості типових приміщень закриваємо монтаж у максимально короткі строки.</p>
                        </div>
                     </div>
 
@@ -1103,8 +789,8 @@
                            </svg>
                         </div>
                        <div class="feature-content">
-                           <h3 class="feature-title">Від непередбачених ситуацій</h3>
-                           <p class="feature-text">Повний контроль усіх робіт і матеріалів. У разі будь-яких непередбачених обставин ваші інтереси захищені.</p>
+                           <h3 class="feature-title">Безкоштовний замір і консультація</h3>
+                           <p class="feature-text">Приїжджаємо на обʼєкт, допомагаємо обрати тип стелі, освітлення та прораховуємо рішення саме під ваш простір.</p>
                        </div>
                     </div>
 
@@ -1116,8 +802,8 @@
                            </svg>
                         </div>
                        <div class="feature-content">
-                           <h3 class="feature-title">Підтримка 24/7</h3>
-                           <p class="feature-text">Постійний звʼязок із нашою командою у будь-який час. Готові допомогти, відповісти на запитання і швидко вирішити проблему.</p>
+                           <h3 class="feature-title">Працюємо цілодобово</h3>
+                           <p class="feature-text">На звʼязку для консультацій, запису на замір і організації монтажу в зручний для клієнта час.</p>
                        </div>
                     </div>
 
@@ -1132,8 +818,8 @@
                            </svg>
                         </div>
                        <div class="feature-content">
-                           <h3 class="feature-title">Гнучка оплата</h3>
-                           <p class="feature-text">Зручні варіанти оплати й розтермінування. Працюємо з різними способами платежу для вашого комфорту.</p>
+                           <h3 class="feature-title">Працюємо за програмою єВідновлення</h3>
+                           <p class="feature-text">Допомагаємо виконувати роботи в межах програми єВідновлення та готуємо рішення під відповідний формат замовлення.</p>
                        </div>
                     </div>
 
@@ -1145,8 +831,8 @@
                            </svg>
                         </div>
                        <div class="feature-content">
-                           <h3 class="feature-title">Висока якість</h3>
-                           <p class="feature-text">Використовуємо лише якісні матеріали й перевірені технології. Кожна робота проходить багатоетапний контроль якості.</p>
+                           <h3 class="feature-title">12 років гарантії</h3>
+                           <p class="feature-text">Даємо гарантію на роботи та використовуємо перевірені матеріали для житлових і комерційних приміщень.</p>
                        </div>
                     </div>
                </div>
@@ -1158,8 +844,8 @@
     <section class="video-reviews-section">
         <div class="video-reviews-wrapper">
             <div class="video-reviews-header">
-                <h2 class="video-reviews-title">Відеовідгуки клієнтів</h2>
-                <p class="video-reviews-subtitle">Подивіться відгуки наших задоволених клієнтів</p>
+                <h2 class="video-reviews-title">Популярні рішення з освітлення</h2>
+                <p class="video-reviews-subtitle">Люстри, світильники, магнітні треки, світлові лінії та інші варіанти, які ми інтегруємо в стелю</p>
             </div>
 
             <div class="video-reviews-container">
@@ -1168,168 +854,149 @@
                         <!-- Video Review Card 1 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=340&fit=crop" alt="Відеовідгук 1">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-11.jpg" alt="Освітлення 1">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Іван Петров</div>
-                                <div class="video-review-role">Власник квартири</div>
-                                <div class="video-review-text">Стелю встановили ідеально. Якість роботи перевершила очікування, дуже задоволений результатом.</div>
+                                <div class="video-review-name">Кільцеві люстри</div>
+                                <div class="video-review-role">Під дизайнерський проєкт</div>
+                                <div class="video-review-text">Підготуємо закладні та монтаж так, щоб великі світильники виглядали легко й працювали надійно.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 2 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=340&fit=crop" alt="Відеовідгук 2">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-09.jpg" alt="Освітлення 2">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Марія Сидорова</div>
-                                <div class="video-review-role">Дизайнерка інтерʼєрів</div>
-                                <div class="video-review-text">Професійний підхід до роботи, увага до деталей і чудовий сервіс. Рекомендую всім.</div>
+                                <div class="video-review-name">Магнітні треки</div>
+                                <div class="video-review-role">Для вітальні та кухні</div>
+                                <div class="video-review-text">Сучасне рішення для гнучкого сценарію освітлення, коли важливі і функціональність, і стиль.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 3 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=340&fit=crop" alt="Відеовідгук 3">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-03.jpg" alt="Освітлення 3">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Олександр Новіков</div>
-                                <div class="video-review-role">Керівник проєкту</div>
-                                <div class="video-review-text">Команда працює швидко і якісно. Були складнощі, але все вирішили професійно.</div>
+                                <div class="video-review-name">Контурна підсвітка</div>
+                                <div class="video-review-role">Мʼяке периметральне світло</div>
+                                <div class="video-review-text">Підкреслює геометрію приміщення та додає ефект дорогого, акуратного інтерʼєру.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 4 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=340&fit=crop" alt="Відеовідгук 4">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-04.jpg" alt="Освітлення 4">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Олена Романова</div>
-                                <div class="video-review-role">Власниця дому</div>
-                                <div class="video-review-text">Квартира змінилася на краще. Стеля виглядає дуже красиво і світло. Дякую за чудову роботу.</div>
+                                <div class="video-review-name">Світлові бокси</div>
+                                <div class="video-review-role">Для сучасної кухні-студії</div>
+                                <div class="video-review-text">Допомагають зонувати простір і формують рівне світло без перевантаження інтерʼєру зайвими елементами.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 5 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=340&fit=crop" alt="Відеовідгук 5">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-05.jpg" alt="Освітлення 5">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Костянтин Борисов</div>
-                                <div class="video-review-role">Підприємець</div>
-                                <div class="video-review-text">Чудовий сервіс і швидке виконання робіт. Ціна доступна, а якість висока.</div>
+                                <div class="video-review-name">Точкове освітлення</div>
+                                <div class="video-review-role">Для санвузлів та вологих зон</div>
+                                <div class="video-review-text">Дає чисту світлову картину, добре працює з вологостійкими стелями та зручне в повсякденному використанні.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 6 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=340&fit=crop" alt="Відеовідгук 6">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-06.jpg" alt="Освітлення 6">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Ольга Морозова</div>
-                                <div class="video-review-role">Викладачка</div>
-                                <div class="video-review-text">Дуже задоволена результатом. Команда ввічлива і відповідальна, все зробили вчасно.</div>
+                                <div class="video-review-name">Підвісні світильники</div>
+                                <div class="video-review-role">Для спальні та зон відпочинку</div>
+                                <div class="video-review-text">Створюють затишну атмосферу і добре комбінуються з прихованою LED-підсвіткою по периметру.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 7 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=340&fit=crop" alt="Відеовідгук 7">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-02.jpg" alt="Освітлення 7">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Віктор Смирнов</div>
-                                <div class="video-review-role">Інженер</div>
-                                <div class="video-review-text">Професіонали своєї справи. Врахували всі мої побажання і запропонували класні ідеї.</div>
+                                <div class="video-review-name">Підсвітка сходів</div>
+                                <div class="video-review-role">Безпека і виразна геометрія</div>
+                                <div class="video-review-text">Підкреслює архітектуру сходового маршу та покращує комфорт користування у вечірній час.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 8 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=340&fit=crop" alt="Відеовідгук 8">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-07.jpg" alt="Освітлення 8">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Анна Кузнецова</div>
-                                <div class="video-review-role">Менеджерка</div>
-                                <div class="video-review-text">Працювали акуратно, без пилу і сміття. Результат перевершив усі мої очікування.</div>
+                                <div class="video-review-name">Акцентне освітлення</div>
+                                <div class="video-review-role">Для глянцевих стель</div>
+                                <div class="video-review-text">Працює на відбитті, додає глибину приміщенню та робить глянцеве полотно ще виразнішим.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 9 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=340&fit=crop" alt="Відеовідгук 9">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-10.jpg" alt="Освітлення 9">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Сергій Лебедєв</div>
-                                <div class="video-review-role">Архітектор</div>
-                                <div class="video-review-text">З вами було приємно працювати. Відмінна якість і творчий підхід до справи.</div>
+                                <div class="video-review-name">Лінійні врізні світильники</div>
+                                <div class="video-review-role">Для коридорів і проходів</div>
+                                <div class="video-review-text">Дають чіткий ритм, витягують простір і добре поєднуються з тіньовими або мінімалістичними стелями.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 10 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&h=340&fit=crop" alt="Відеовідгук 10">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-03.jpg" alt="Освітлення 10">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Тетяна Волкова</div>
-                                <div class="video-review-role">Лікарка</div>
-                                <div class="video-review-text">Стеля красива й екологічна. Спокійно рекомендую всім своїм знайомим.</div>
+                                <div class="video-review-name">LED-периметр</div>
+                                <div class="video-review-role">Для складної геометрії</div>
+                                <div class="video-review-text">Мʼяко обводить контур приміщення і створює відчуття цілісного, дорогого світлового рішення.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 11 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=340&fit=crop" alt="Відеовідгук 11">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-09.jpg" alt="Освітлення 11">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Дмитро Герасимов</div>
-                                <div class="video-review-role">Будівельник</div>
-                                <div class="video-review-text">Чудова бригада. Знають свою справу і працюють із душею. Велике дякую.</div>
+                                <div class="video-review-name">Магнітні системи</div>
+                                <div class="video-review-role">Гнучкий сценарій освітлення</div>
+                                <div class="video-review-text">Дозволяють змінювати світлові модулі під задачі інтерʼєру без складних переробок у майбутньому.</div>
                             </div>
                         </div>
 
                         <!-- Video Review Card 12 -->
                         <div class="video-review-card">
                             <div class="video-review-thumbnail">
-                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=340&fit=crop" alt="Відеовідгук 12">
-                                <div class="video-play-button">▶</div>
+                                <img src="./img/portfolio-11.jpg" alt="Освітлення 12">
                             </div>
                             <div class="video-review-content">
-                                <div class="video-review-name">Людмила Павлова</div>
-                                <div class="video-review-role">Дизайнерка</div>
-                                <div class="video-review-text">Роботу виконано відмінно. Усі деталі продумані, якість на висоті.</div>
+                                <div class="video-review-name">Люстри та бра</div>
+                                <div class="video-review-role">Підбір під стиль кімнати</div>
+                                <div class="video-review-text">Інтегруємо різні види декоративного світла так, щоб стеля залишалася акуратною, а кімната отримувала правильний акцент.</div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="video-reviews-controls">
-                    <div class="video-reviews-arrows">
-                        <button class="video-reviews-arrow" id="prevVideoReviews"><img src="./img/arrow-left.png" alt=""></button>
-                        <button class="video-reviews-arrow" id="nextVideoReviews"><img src="./img/arrow-right.png" alt=""></button>
-                    </div>
-                    <span class="video-reviews-pagination"><span id="videoReviewsIndex">1</span> / <span id="videoReviewsTotal">4</span></span>
-                </div>
             </div>
         </div>
     </section>
@@ -1338,42 +1005,37 @@
     <section class="testimonials-section-new">
         <div class="testimonials-wrapper-new">
             <div class="testimonials-header-new">
-                <h2 class="testimonials-title-new">Клієнти рекомендують нас знайомим</h2>
-                <p class="testimonials-subtitle-new">Короткі відгуки про сервіс, якість монтажу та результат</p>
+                <h2 class="testimonials-title-new">Про команду «Твоя Стеля»</h2>
+                <p class="testimonials-subtitle-new">Працюємо якісно, відповідально та з турботою про кожного клієнта</p>
             </div>
 
             <div class="testimonials-container-new">
                 <div class="testimonials-grid-new">
                     <div class="testimonial-card-new">
                         <div class="testimonial-avatar-new">
-                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="Клієнтка">
+                        <img src="./img/logo.jpg" alt="Твоя Стеля">
                         </div>
-                        <p class="testimonial-text-new">Тепер у Webflow можна додавати обводку для тексту</p>
-                        <p class="testimonial-name-new">МАРЧЕНКО Н.І</p>
+                        <p class="testimonial-text-new">«Твоя Стеля» — це команда майстрів, яка перетворює звичайні приміщення на стильні та сучасні інтерʼєри.</p>
+                        <p class="testimonial-name-new">СТИЛЬ ТА АКУРАТНІСТЬ</p>
                     </div>
 
                     <div class="testimonial-card-new">
                         <div class="testimonial-avatar-new">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Клієнт">
+                        <img src="./img/logo.jpg" alt="Твоя Стеля">
                         </div>
-                        <p class="testimonial-text-new">Тепер у Webflow можна додавати обводку для тексту</p>
-                        <p class="testimonial-name-new">ІВАНОВ В.О</p>
+                        <p class="testimonial-text-new">За плечима команди 5 років роботи на ринку та приблизно від 500 до 1000 виконаних обʼєктів у квартирах, будинках і комерції.</p>
+                        <p class="testimonial-name-new">ДОСВІД І ПРАКТИКА</p>
                     </div>
 
                     <div class="testimonial-card-new">
                         <div class="testimonial-avatar-new">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop" alt="Клієнтка">
+                        <img src="./img/logo.jpg" alt="Твоя Стеля">
                         </div>
-                        <p class="testimonial-text-new">Тепер у Webflow можна додавати обводку для тексту</p>
-                        <p class="testimonial-name-new">ПЕТРЕНКО А.М</p>
+                        <p class="testimonial-text-new">Працюємо по Білій Церкві, Фастову, Василькову, Узину, Володарці, Рокитному, Гребінках, Сквирі, Гатному, Вишневому, Крюківщині, Боярці та по всій Київській області.</p>
+                        <p class="testimonial-name-new">ГЕОГРАФІЯ РОБІТ</p>
                     </div>
                 </div>
 
-                <div class="testimonials-nav-new">
-                    <button class="testimonials-arrow-new" id="prevTestimonial">←</button>
-                    <span class="testimonials-pagination-new"><span id="testimonialIndex">01</span> / 04</span>
-                    <button class="testimonials-arrow-new" id="nextTestimonial">→</button>
-                </div>
             </div>
         </div>
     </section>
@@ -1385,22 +1047,23 @@
                 <!-- Left Column: Address, Contact, Hours -->
                 <div class="footer-column-left">
                     <div class="footer-info-block">
-                        <div class="footer-block-title">📍 Адреса</div>
-                        <div class="footer-block-content">м. Львів, вул. Зелена, 27</div>
+                        <div class="footer-block-title">📍 Географія роботи</div>
+                        <div class="footer-block-content">Біла Церква та район, Фастів та район, Васильків та район, Узин, Володарка, Рокитне, Гребінки, Сквира, Гатне, Вишневе, Крюківщина, Боярка, Київська область.</div>
                     </div>
 
                     <div class="footer-info-block">
                         <div class="footer-block-title">📞 Контакти</div>
                         <div class="footer-block-content">
-                            <a href="tel:+380671245678">067 124-56-78</a><br>
-                            <a href="tel:+380501834265">050 183-42-65</a><br>
-                            <a href="tel:+380931572486">093 157-24-86</a>
+                            <a href="tel:+380965125149">096 512 51 49</a><br>
+                            <a href="tel:+380961013101">096 101 31 01</a><br>
+                            <a href="mailto:tvoyastelya163@gmail.com">tvoyastelya163@gmail.com</a><br>
+                            Telegram / Viber / WhatsApp для заявок
                         </div>
                     </div>
 
                     <div class="footer-info-block">
                         <div class="footer-block-title">🕐 Режим роботи</div>
-                        <div class="footer-block-content">Щодня 9:00 - 21:00</div>
+                        <div class="footer-block-content">Цілодобово</div>
                     </div>
                 </div>
 
@@ -1408,10 +1071,12 @@
                     <div class="footer-column-middle">
                     <div class="footer-column-title">Слідкуйте за нами</div>
                     <div class="social-links">
-                        <a href="tel:+380966773030" class="social-link" title="Подзвонити нам">📞</a>
-                        <a href="#contact" class="social-link" title="Секція контактів">📷</a>
-                        <a href="#portfolio" class="social-link" title="Портфоліо">𝕏</a>
-                        <a href="#properties" class="social-link" title="Порівняння">in</a>
+                        <a href="viber://chat?number=%2B380965125149" class="social-link" title="Viber">V</a>
+                        <a href="https://wa.me/380965125149" class="social-link" title="WhatsApp" target="_blank" rel="noreferrer">W</a>
+                        <a href="https://www.instagram.com/tvoya_stelya.bc?utm_source=qr" class="social-link" title="Instagram" target="_blank" rel="noreferrer">Ig</a>
+                        <a href="https://www.facebook.com/share/1FxtwiVSgb/?mibextid=wwXIfr" class="social-link" title="Facebook" target="_blank" rel="noreferrer">Fb</a>
+                        <a href="https://www.tiktok.com/@tolik.pavlenok?_r=1" class="social-link" title="TikTok" target="_blank" rel="noreferrer">Tk</a>
+                        <a href="https://www.olx.ua/d/uk/obyavlenie/natyazhn-stel-kalinvka-ta-rayon-320grn-ID10B3ZZ.html" class="social-link" title="OLX" target="_blank" rel="noreferrer">Olx</a>
                     </div>
                 </div>
 
@@ -1421,16 +1086,16 @@
                     <div class="footer-links-column">
                         <a href="#top" class="footer-link-item">На початок</a>
                         <a href="#portfolio" class="footer-link-item">Портфоліо</a>
-                        <a href="#properties" class="footer-link-item">Порівняння</a>
+                        <a href="#properties" class="footer-link-item">Матеріали</a>
                         <a href="#contact" class="footer-link-item">Контакти</a>
-                        <a href="tel:+380966773030" class="footer-link-item">Подзвонити</a>
+                        <a href="http://tvoyastelya.com.ua/" class="footer-link-item" target="_blank" rel="noreferrer">tvoyastelya.com.ua</a>
                     </div>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <div class="footer-copyright-text">
-                    © 2023 Ваша компанія | Дизайн і розробка: <a href="https://github.com/vladihnatovvv" target="_blank" rel="noreferrer">Vlad Ihnatov</a>
+                    © 2026 Твоя Стеля. Натяжні стелі, освітлення, карнизи, ремонт і сервіс стель.
                 </div>
             </div>
         </div>
